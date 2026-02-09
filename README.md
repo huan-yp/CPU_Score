@@ -1,5 +1,7 @@
 # CPU 性能排行榜
 
+[View it on Web](https://github.com/huan-yp/CPU_Score)
+
 主流 CPU 单核/多核性能对标工具，基于 Geekbench 6 分数。
 
 ## 功能特性
