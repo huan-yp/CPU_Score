@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>主流 CPU 性能排行榜</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f9f9f9; padding: 20px; }
+        .container { max-width: 980px; margin: 0 auto; background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden; }
+
+        table { width: 100%; border-collapse: collapse; }
+        th { text-align: left; background: #fcfcfc; color: #666; font-size: 14px; padding: 12px 20px; border-bottom: 1px solid #eee; }
+        td { padding: 12px 20px; border-bottom: 1px solid #f5f5f5; font-size: 14px; color: #333; vertical-align: middle; }
+
+        .name-col { width: 40%; font-weight: 500; }
+        .score-col { width: 12%; text-align: right; font-family: "Courier New", monospace; font-weight: bold; }
+        .graph-col { width: 36%; }
+        .select-col { width: 8%; text-align: center; }
+
+        tr:hover { background-color: #f0f7ff; }
+
+        .filter-section { padding: 20px; background: #fff; border-bottom: 1px solid #eee; }
+        .filter-row { display: flex; gap: 16px; margin-bottom: 12px; align-items: center; flex-wrap: wrap; }
+        .filter-group { display: flex; align-items: center; gap: 10px; }
+        .filter-label { font-weight: bold; font-size: 14px; color: #555; }
+
+        input[type="text"], input[type="number"] {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 180px;
+        }
+
+        .checkbox-group { display: flex; gap: 15px; flex-wrap: wrap; }
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            cursor: pointer;
+            background: #f0f0f0;
+            padding: 5px 10px;
+            border-radius: 15px;
+            border: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        .checkbox-item:hover { background: #e5e5e5; }
+        .checkbox-item.checked { background: #e3f2fd; border-color: #2196F3; color: #0d47a1; }
+        .checkbox-item input { display: none; }
+
+        .row-check {
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+
+        .toggle-item { background: #fff8e1; }
+        .toggle-item.checked { background: #ffecb3; border-color: #ffb300; color: #8d6e00; }
+
+        .action-button {
+            border: 1px solid #ddd;
+            background: #fafafa;
+            color: #333;
+            font-size: 12px;
+            padding: 6px 10px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .action-button:hover { background: #f0f0f0; }
+        .action-button.active { background: #e3f2fd; border-color: #2196F3; color: #0d47a1; }
+
+        .count-info { color: #888; font-size: 12px; margin-left: auto; }
+
+        .bar-group { display: grid; gap: 6px; }
+        .bar-row { display: grid; grid-template-columns: 42px 1fr; align-items: center; gap: 8px; }
+        .bar-label { font-size: 11px; color: #666; text-align: right; }
+        .bar-track { height: 10px; background: #f0f0f0; border-radius: 4px; overflow: hidden; }
+        .benchmark-bar { height: 10px; border-radius: 4px; transition: width 0.5s ease-in-out; min-width: 2px; }
+        .single-bar { background: linear-gradient(90deg, #66bb6a, #2e7d32); }
+        .multi-bar { background: linear-gradient(90deg, #42a5f5, #1565c0); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="filter-section">
+        <div class="filter-row">
+            <div class="filter-group">
+                <span class="filter-label">🔍 型号搜索:</span>
+                <input type="text" id="search-input" placeholder="输入 CPU 型号 (e.g. 9700X)...">
+            </div>
+            <div class="filter-group">
+                <span class="filter-label">单核最低分:</span>
+                <input type="number" id="single-input" placeholder="单核最低分" step="100" value="0">
+            </div>
+            <div class="filter-group">
+                <span class="filter-label">多核最低分:</span>
+                <input type="number" id="multi-input" placeholder="多核最低分" step="500" value="0">
+            </div>
+            <span class="count-info" id="count-display">加载中...</span>
+        </div>
+        <div class="filter-row">
+            <span class="filter-label">厂商:</span>
+            <div class="checkbox-group" id="vendor-filters">
+                <!-- JS 自动生成 -->
+            </div>
+        </div>
+        <div class="filter-row">
+            <span class="filter-label">设备类型:</span>
+            <div class="checkbox-group" id="device-filters">
+                <!-- JS 自动生成 -->
+            </div>
+        </div>
+        <div class="filter-row">
+            <span class="filter-label">针脚/接口:</span>
+            <div class="checkbox-group" id="socket-filters">
+                <!-- JS 自动生成 -->
+            </div>
+        </div>
+        <div class="filter-row">
+            <span class="filter-label">排序方式:</span>
+            <div class="filter-group">
+                <button class="action-button active" id="sort-multi" data-sort="multi">按多核</button>
+                <button class="action-button" id="sort-single" data-sort="single">按单核</button>
+            </div>
+        </div>
+        <div class="filter-row">
+            <span class="filter-label">对比模式:</span>
+            <div class="checkbox-group">
+                <label class="checkbox-item toggle-item" id="selected-toggle">
+                    <input type="checkbox" id="show-selected">
+                    仅展示已勾选
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th class="select-col">选择</th>
+                <th class="name-col">CPU 型号</th>
+                <th class="score-col">单核</th>
+                <th class="score-col">多核</th>
+                <th class="graph-col">性能对比</th>
+            </tr>
+        </thead>
+        <tbody id="cpu-table">
+        </tbody>
+    </table>
+</div>
+
+<script>
+    // 数据占位符：Python 脚本会替换下面这个变量的值
+    const cpuData = [
+        {"name": "SAMPLE Ryzen 9 9950X", "single": 3384, "multi": 25400},
+        {"name": "SAMPLE Core i9-14900KS", "single": 3235, "multi": 22500},
+        {"name": "SAMPLE Ryzen 7 9700X", "single": 3348, "multi": 16947}
+    ];
+
+    const tableBody = document.getElementById('cpu-table');
+    const searchInput = document.getElementById('search-input');
+    const singleInput = document.getElementById('single-input');
+    const multiInput = document.getElementById('multi-input');
+    const countDisplay = document.getElementById('count-display');
+    const sortMultiButton = document.getElementById('sort-multi');
+    const sortSingleButton = document.getElementById('sort-single');
+    const showSelectedInput = document.getElementById('show-selected');
+    const selectedToggle = document.getElementById('selected-toggle');
+    const vendorContainer = document.getElementById('vendor-filters');
+    const deviceContainer = document.getElementById('device-filters');
+    const socketContainer = document.getElementById('socket-filters');
+
+    const vendorRules = [
+        { label: 'AMD', key: 'amd', regex: /\b(amd|ryzen|athlon)\b/i },
+        { label: 'Intel', key: 'intel', regex: /\b(intel|core|pentium|celeron)\b/i }
+    ];
+
+    // 笔记本/移动端 CPU 检测正则
+    // 匹配后缀: U/H/HX/HK/HS/HQ/MQ/Y/P(+可选3D)、M/MX(Haswell移动)、
+    // G7/G4/G1(Ice/Tiger Lake)、NG7/NG4(Mac版)、GRE/URE(嵌入式)、
+    // N系列(Alder Lake-N)、AMD Ryzen AI/Z1(移动/掌机)、其他移动型号
+    const laptopRegex = /\d+(HX|HK|HS|HQ|MQ|H|U|Y|P)(3D)?[\s\(]|\d+MX?\b|\d+G\d|\d+NG\d|\d+GRE\b|\d+URE\b|i\d-N\d+|Ryzen\s+AI\b|Ryzen\s+Z1|5125C\b|U300|Pentium\s+(Gold\s+)?7505|Pentium\s+6805|6860Z|Mobile/i;
+
+    const socketRules = [
+        { label: 'AM5 (Zen4/5)', regex: /Ryzen\s+(3|5|7|9)\s+(PRO\s+)?((7|8|9)\d{3}|[23]\d{2})(X3D|XT|GE|X|GT|G|F)?\b/i, note: 'Ryzen 7000/8000/9000/200 系列' },
+        { label: 'AM4 (Zen~Zen3)', regex: /Ryzen\s+(3|5|7|9)\s+(PRO\s+)?[1-5]\d{3}(X3D|XT|GE|X|GT|G)?\b|Athlon\b/i, note: 'Ryzen 1000~5000 系列' },
+        { label: 'HEDT (X299/X99)', regex: /Core\s+i[579]\s*-?\d+X[E]?\s|Core\s+i7\s*-?(6900|6850|6800|5930|5820)/i, note: 'X299/X99 发烧平台' },
+        { label: 'LGA1700 (12-14代)', regex: /Core\s+(i[3579])\s*-?1[2-4]\d{3}|Core\s+Ultra\b|Pentium\s+Gold\s+G7|Celeron\s+G69/i, note: '12th~14th Gen Intel' },
+        { label: 'LGA1200 (10-11代)', regex: /Core\s+(i[3579])\s*-?1[01]\d{3}|Pentium\s+Gold\s+G6[45]/i, note: '10th~11th Gen Intel' },
+        { label: 'LGA1151v2 (8-9代)', regex: /Core\s+(i[3579])\s*-?[89]\d{3}/i, note: '8th~9th Gen Intel' },
+        { label: 'LGA1151 (6-7代)', regex: /Core\s+(i[3579])\s*-?[67]\d{3}/i, note: '6th~7th Gen Intel' },
+        { label: 'LGA1150 (4-5代)', regex: /Core\s+(i[3579])\s*-?[45]\d{3}/i, note: '4th~5th Gen Intel' }
+    ];
+
+    const deviceRules = [
+        { label: 'Laptop', key: 'laptop' },
+        { label: 'Desktop', key: 'desktop' }
+    ];
+
+    const normalizedData = cpuData.map(item => {
+        const singleValue = typeof item.single === 'number' ? item.single : null;
+        const multiValue = typeof item.multi === 'number' ? item.multi : null;
+        const nameLower = item.name.toLowerCase();
+        const isLaptop = laptopRegex.test(item.name);
+        const vendor = vendorRules.find(rule => rule.regex.test(item.name))?.key || 'other';
+        const socketLabels = new Set();
+
+        if (isLaptop) {
+            socketLabels.add('Mobile/BGA');
+        } else {
+            // 按优先级匹配第一个命中的接口（HEDT 在 LGA1151/1150 前，避免误判）
+            for (let j = 0; j < socketRules.length; j++) {
+                if (socketRules[j].regex.test(item.name)) {
+                    socketLabels.add(socketRules[j].label);
+                    break;
+                }
+            }
+        }
+        if (socketLabels.size === 0) {
+            socketLabels.add('Unknown');
+        }
+
+        return {
+            name: item.name,
+            nameLower,
+            single: singleValue || 0,
+            multi: multiValue || 0,
+            singleText: singleValue === null ? '-' : singleValue.toLocaleString(),
+            multiText: multiValue === null ? '-' : multiValue.toLocaleString(),
+            vendor,
+            deviceType: isLaptop ? 'laptop' : 'desktop',
+            sockets: socketLabels
+        };
+    });
+
+    let sortMode = 'multi';
+    let renderToken = 0;
+    let selectedNames = new Set();
+    let activeVendors = new Set();
+    let activeDevices = new Set();
+    let activeSockets = new Set();
+
+    function init() {
+        createVendorCheckboxes();
+        createDeviceCheckboxes();
+        createSocketCheckboxes();
+
+        const debouncedRender = debounce(scheduleRender, 120);
+        searchInput.addEventListener('input', debouncedRender);
+        singleInput.addEventListener('input', debouncedRender);
+        multiInput.addEventListener('input', debouncedRender);
+
+        sortMultiButton.addEventListener('click', () => setSortMode('multi'));
+        sortSingleButton.addEventListener('click', () => setSortMode('single'));
+        showSelectedInput.addEventListener('change', () => {
+            if (showSelectedInput.checked) {
+                selectedToggle.classList.add('checked');
+            } else {
+                selectedToggle.classList.remove('checked');
+            }
+            scheduleRender();
+        });
+        tableBody.addEventListener('change', event => {
+            const target = event.target;
+            if (!target.classList.contains('row-check')) return;
+            const name = target.getAttribute('data-name');
+            if (target.checked) {
+                selectedNames.add(name);
+            } else {
+                selectedNames.delete(name);
+            }
+            if (showSelectedInput.checked) {
+                scheduleRender();
+            }
+        });
+
+        renderTable(normalizedData);
+    }
+
+    function createCheckboxes(container, items, activeSet, withNote = false) {
+        items.forEach(item => {
+            const label = document.createElement('label');
+            label.className = 'checkbox-item';
+            const title = withNote && item.note ? ` title="${item.note}"` : '';
+            label.innerHTML = `
+                <input type="checkbox" value="${item.key}">
+                <span${title}>${item.label}</span>
+            `;
+            const checkbox = label.querySelector('input');
+            checkbox.addEventListener('change', () => {
+                if (checkbox.checked) {
+                    label.classList.add('checked');
+                    activeSet.add(item.key);
+                } else {
+                    label.classList.remove('checked');
+                    activeSet.delete(item.key);
+                }
+                scheduleRender();
+            });
+            container.appendChild(label);
+        });
+    }
+
+    function createVendorCheckboxes() {
+        const items = vendorRules.map(rule => ({ label: rule.label, key: rule.key }));
+        createCheckboxes(vendorContainer, items, activeVendors);
+    }
+
+    function createDeviceCheckboxes() {
+        createCheckboxes(deviceContainer, deviceRules, activeDevices);
+    }
+
+    function createSocketCheckboxes() {
+        const items = socketRules.map(rule => ({
+            label: rule.label,
+            key: rule.label,
+            note: rule.note
+        }));
+        items.push({ label: 'Mobile/BGA', key: 'Mobile/BGA', note: '笔记本集成 BGA 焊接' });
+        items.push({ label: 'Unknown', key: 'Unknown', note: '未识别的接口' });
+        createCheckboxes(socketContainer, items, activeSockets, true);
+    }
+
+    function setSortMode(mode) {
+        sortMode = mode;
+        if (mode === 'multi') {
+            sortMultiButton.classList.add('active');
+            sortSingleButton.classList.remove('active');
+        } else {
+            sortSingleButton.classList.add('active');
+            sortMultiButton.classList.remove('active');
+        }
+        scheduleRender();
+    }
+
+    function scheduleRender() {
+        const token = ++renderToken;
+        requestAnimationFrame(() => {
+            if (token !== renderToken) return;
+            renderTable(normalizedData);
+        });
+    }
+
+    function renderTable(data) {
+        const searchText = searchInput.value.toLowerCase();
+        const minSingle = parseInt(singleInput.value, 10) || 0;
+        const minMulti = parseInt(multiInput.value, 10) || 0;
+        const showSelected = showSelectedInput.checked;
+
+        const filtered = [];
+        let maxSingle = 0;
+        let maxMulti = 0;
+
+        for (let i = 0; i < data.length; i++) {
+            const item = data[i];
+            if (item.single < minSingle) continue;
+            if (item.multi < minMulti) continue;
+            if (searchText && !item.nameLower.includes(searchText)) continue;
+            if (showSelected && !selectedNames.has(item.name)) continue;
+
+            if (activeVendors.size > 0 && !activeVendors.has(item.vendor)) continue;
+            if (activeDevices.size > 0 && !activeDevices.has(item.deviceType)) continue;
+            if (activeSockets.size > 0) {
+                let socketMatch = false;
+                for (const socket of item.sockets) {
+                    if (activeSockets.has(socket)) {
+                        socketMatch = true;
+                        break;
+                    }
+                }
+                if (!socketMatch) continue;
+            }
+
+            filtered.push(item);
+            if (item.single > maxSingle) maxSingle = item.single;
+            if (item.multi > maxMulti) maxMulti = item.multi;
+        }
+
+        const sortKey = sortMode === 'single' ? 'single' : 'multi';
+        filtered.sort((a, b) => (b[sortKey] || 0) - (a[sortKey] || 0));
+
+        tableBody.innerHTML = '';
+        if (filtered.length === 0) {
+            tableBody.innerHTML = '<tr><td colspan="5" style="text-align:center; padding: 20px;">没有匹配的 CPU</td></tr>';
+        } else {
+            const rows = new Array(filtered.length);
+            for (let i = 0; i < filtered.length; i++) {
+                const cpu = filtered[i];
+                const singleWidth = maxSingle ? Math.min((cpu.single / maxSingle) * 100, 100) : 0;
+                const multiWidth = maxMulti ? Math.min((cpu.multi / maxMulti) * 100, 100) : 0;
+                const isChecked = selectedNames.has(cpu.name);
+
+                rows[i] = `
+                    <tr>
+                        <td class="select-col">
+                            <input class="row-check" type="checkbox" data-name="${cpu.name}" ${isChecked ? 'checked' : ''}>
+                        </td>
+                        <td class="name-col">${cpu.name}</td>
+                        <td class="score-col">${cpu.singleText}</td>
+                        <td class="score-col">${cpu.multiText}</td>
+                        <td class="graph-col">
+                            <div class="bar-group">
+                                <div class="bar-row">
+                                    <span class="bar-label">单核</span>
+                                    <div class="bar-track">
+                                        <div class="benchmark-bar single-bar" style="width: ${singleWidth}%"></div>
+                                    </div>
+                                </div>
+                                <div class="bar-row">
+                                    <span class="bar-label">多核</span>
+                                    <div class="bar-track">
+                                        <div class="benchmark-bar multi-bar" style="width: ${multiWidth}%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }
+            tableBody.innerHTML = rows.join('');
+        }
+
+        countDisplay.textContent = `显示 ${filtered.length} / ${data.length} 条`;
+    }
+
+    function debounce(fn, waitMs) {
+        let timerId = null;
+        return () => {
+            if (timerId) {
+                clearTimeout(timerId);
+            }
+            timerId = setTimeout(() => {
+                timerId = null;
+                fn();
+            }, waitMs);
+        };
+    }
+
+    init();
+</script>
+
+</body>
+</html>

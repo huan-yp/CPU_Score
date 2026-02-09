@@ -1,0 +1,3582 @@
+[
+    {
+        "name": "Intel Core i9-14900KS 3.2 GHz (24 cores)",
+        "single": 3235,
+        "multi": 23107
+    },
+    {
+        "name": "Intel Core Ultra 9 285K 3.7 GHz (24 cores)",
+        "single": 3201,
+        "multi": 22565
+    },
+    {
+        "name": "AMD Ryzen 9 9950X3D 4.3 GHz (16 cores)",
+        "single": 3397,
+        "multi": 22203
+    },
+    {
+        "name": "AMD Ryzen 9 9950X 4.3 GHz (16 cores)",
+        "single": 3384,
+        "multi": 21436
+    },
+    {
+        "name": "Intel Core i9-13900KS 3.2 GHz (24 cores)",
+        "single": 3123,
+        "multi": 21370
+    },
+    {
+        "name": "Intel Core Ultra 7 265K 3.9 GHz (20 cores)",
+        "single": 3062,
+        "multi": 20554
+    },
+    {
+        "name": "Intel Core Ultra 7 265KF 3.9 GHz (20 cores)",
+        "single": 3055,
+        "multi": 20370
+    },
+    {
+        "name": "Intel Core i9-14900KF 3.2 GHz (24 cores)",
+        "single": 3069,
+        "multi": 20311
+    },
+    {
+        "name": "Intel Core i9-14900K 3.2 GHz (24 cores)",
+        "single": 3051,
+        "multi": 20127
+    },
+    {
+        "name": "AMD Ryzen 9 9900X3D 4.4 GHz (12 cores)",
+        "single": 3284,
+        "multi": 20112
+    },
+    {
+        "name": "Intel Core i9-13900K 3.0 GHz (24 cores)",
+        "single": 2984,
+        "multi": 19943
+    },
+    {
+        "name": "AMD Ryzen 9 9900X 4.4 GHz (12 cores)",
+        "single": 3339,
+        "multi": 19780
+    },
+    {
+        "name": "AMD Ryzen 9 7950X3D 4.2 GHz (16 cores)",
+        "single": 2926,
+        "multi": 19643
+    },
+    {
+        "name": "Intel Core i9-13900KF 3.0 GHz (24 cores)",
+        "single": 2920,
+        "multi": 19497
+    },
+    {
+        "name": "AMD Ryzen 9 7950X 4.5 GHz (16 cores)",
+        "single": 2976,
+        "multi": 19296
+    },
+    {
+        "name": "Intel Core i7-14700KF 3.4 GHz (20 cores)",
+        "single": 2960,
+        "multi": 19183
+    },
+    {
+        "name": "Intel Core i7-14700K 3.4 GHz (20 cores)",
+        "single": 2922,
+        "multi": 18800
+    },
+    {
+        "name": "AMD Ryzen 7 9800X3D 4.7 GHz (8 cores)",
+        "single": 3338,
+        "multi": 18349
+    },
+    {
+        "name": "Intel Core i9-14900F 2.0 GHz (24 cores)",
+        "single": 2849,
+        "multi": 18050
+    },
+    {
+        "name": "Intel Core Ultra 9 275HX 2.7 GHz (24 cores)",
+        "single": 2836,
+        "multi": 17913
+    },
+    {
+        "name": "AMD Ryzen 9 7900X 4.7 GHz (12 cores)",
+        "single": 2945,
+        "multi": 17737
+    },
+    {
+        "name": "Intel Core i7-13700K 3.4 GHz (16 cores)",
+        "single": 2846,
+        "multi": 17675
+    },
+    {
+        "name": "AMD Ryzen AI Max+ 395 3.0 GHz (16 cores)",
+        "single": 2769,
+        "multi": 17591
+    },
+    {
+        "name": "AMD Ryzen 9 7900X3D 4.4 GHz (12 cores)",
+        "single": 2870,
+        "multi": 17588
+    },
+    {
+        "name": "Intel Core i7-13700KF 3.4 GHz (16 cores)",
+        "single": 2882,
+        "multi": 17456
+    },
+    {
+        "name": "Intel Core i9-13900F 2.0 GHz (24 cores)",
+        "single": 2800,
+        "multi": 17179
+    },
+    {
+        "name": "AMD Ryzen 7 9700X 3.8 GHz (8 cores)",
+        "single": 3348,
+        "multi": 16946
+    },
+    {
+        "name": "AMD Ryzen AI Max 390 3.2 GHz (12 cores)",
+        "single": 2729,
+        "multi": 16806
+    },
+    {
+        "name": "Intel Core i9-14900 2.0 GHz (24 cores)",
+        "single": 2798,
+        "multi": 16805
+    },
+    {
+        "name": "AMD Ryzen 9 7900 3.7 GHz (12 cores)",
+        "single": 2867,
+        "multi": 16754
+    },
+    {
+        "name": "AMD Ryzen 9 7945HX3D 2.3 GHz (16 cores)",
+        "single": 2763,
+        "multi": 16694
+    },
+    {
+        "name": "AMD Ryzen 9 PRO 7945 3.7 GHz (12 cores)",
+        "single": 2911,
+        "multi": 16597
+    },
+    {
+        "name": "Intel Core i9-13900 2.0 GHz (24 cores)",
+        "single": 2750,
+        "multi": 16365
+    },
+    {
+        "name": "Intel Core i7-14700F 2.1 GHz (20 cores)",
+        "single": 2701,
+        "multi": 16331
+    },
+    {
+        "name": "AMD Ryzen 9 7945HX 2.5 GHz (16 cores)",
+        "single": 2763,
+        "multi": 16074
+    },
+    {
+        "name": "Intel Core i5-14600K 3.5 GHz (14 cores)",
+        "single": 2831,
+        "multi": 16011
+    },
+    {
+        "name": "Intel Core i9-12900KS 3.4 GHz (16 cores)",
+        "single": 2710,
+        "multi": 15975
+    },
+    {
+        "name": "Intel Core i7-13700F 2.1 GHz (16 cores)",
+        "single": 2676,
+        "multi": 15758
+    },
+    {
+        "name": "Intel Core i7-14700 2.1 GHz (20 cores)",
+        "single": 2717,
+        "multi": 15639
+    },
+    {
+        "name": "Intel Core i5-14600KF 3.5 GHz (14 cores)",
+        "single": 2776,
+        "multi": 15585
+    },
+    {
+        "name": "Intel Core i9-14900HX 2.2 GHz (24 cores)",
+        "single": 2654,
+        "multi": 15463
+    },
+    {
+        "name": "Intel Core i5-13600KF 3.5 GHz (14 cores)",
+        "single": 2751,
+        "multi": 15451
+    },
+    {
+        "name": "AMD Ryzen 7 7700X 4.5 GHz (8 cores)",
+        "single": 2976,
+        "multi": 15448
+    },
+    {
+        "name": "Intel Core i9-12900K 3.2 GHz (16 cores)",
+        "single": 2600,
+        "multi": 15260
+    },
+    {
+        "name": "AMD Ryzen 7 7800X3D 4.2 GHz (8 cores)",
+        "single": 2722,
+        "multi": 15036
+    },
+    {
+        "name": "Intel Core i5-13600K 3.5 GHz (14 cores)",
+        "single": 2681,
+        "multi": 14977
+    },
+    {
+        "name": "AMD Ryzen 5 9600X 3.9 GHz (6 cores)",
+        "single": 3332,
+        "multi": 14898
+    },
+    {
+        "name": "AMD Ryzen 7 7700 3.8 GHz (8 cores)",
+        "single": 2877,
+        "multi": 14817
+    },
+    {
+        "name": "Intel Core i9-12900KF 3.2 GHz (16 cores)",
+        "single": 2585,
+        "multi": 14798
+    },
+    {
+        "name": "Intel Core Ultra 9 285H 2.9 GHz (16 cores)",
+        "single": 2610,
+        "multi": 14793
+    },
+    {
+        "name": "Intel Core i7-13700 2.1 GHz (16 cores)",
+        "single": 2637,
+        "multi": 14441
+    },
+    {
+        "name": "AMD Ryzen 5 9600 3.8 GHz (6 cores)",
+        "single": 3205,
+        "multi": 14341
+    },
+    {
+        "name": "AMD Ryzen AI 9 HX 375 2.0 GHz (12 cores)",
+        "single": 2637,
+        "multi": 13993
+    },
+    {
+        "name": "AMD Ryzen 9 7845HX 3.0 GHz (12 cores)",
+        "single": 2632,
+        "multi": 13877
+    },
+    {
+        "name": "Intel Core i5-14600 2.7 GHz (14 cores)",
+        "single": 2632,
+        "multi": 13874
+    },
+    {
+        "name": "Intel Core i7-12700K 3.6 GHz (12 cores)",
+        "single": 2557,
+        "multi": 13868
+    },
+    {
+        "name": "Intel Core i9-12900F 2.4 GHz (16 cores)",
+        "single": 2527,
+        "multi": 13847
+    },
+    {
+        "name": "AMD Ryzen 7 8700G 4.2 GHz (8 cores)",
+        "single": 2649,
+        "multi": 13509
+    },
+    {
+        "name": "Intel Core i7-14700HX 2.1 GHz (20 cores)",
+        "single": 2506,
+        "multi": 13476
+    },
+    {
+        "name": "Intel Core i7-12700KF 3.6 GHz (12 cores)",
+        "single": 2515,
+        "multi": 13469
+    },
+    {
+        "name": "AMD Ryzen AI 9 HX 370 2.0 GHz (12 cores)",
+        "single": 2599,
+        "multi": 13363
+    },
+    {
+        "name": "Intel Core Ultra 7 255H 2.0 GHz (16 cores)",
+        "single": 2509,
+        "multi": 13349
+    },
+    {
+        "name": "Intel Core i9-12900 2.4 GHz (16 cores)",
+        "single": 2514,
+        "multi": 13180
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 7745 3.8 GHz (8 cores)",
+        "single": 2703,
+        "multi": 13061
+    },
+    {
+        "name": "AMD Ryzen 7 8700F 4.1 GHz (8 cores)",
+        "single": 2649,
+        "multi": 13021
+    },
+    {
+        "name": "Intel Core i7-14650HX 2.2 GHz (16 cores)",
+        "single": 2414,
+        "multi": 12961
+    },
+    {
+        "name": "AMD Ryzen 5 7600X 4.7 GHz (6 cores)",
+        "single": 2890,
+        "multi": 12874
+    },
+    {
+        "name": "Intel Core i5-14600T 1.8 GHz (14 cores)",
+        "single": 2568,
+        "multi": 12843
+    },
+    {
+        "name": "AMD Ryzen 7 7745HX 3.6 GHz (8 cores)",
+        "single": 2623,
+        "multi": 12794
+    },
+    {
+        "name": "Intel Core i7-13700E 1.9 GHz (16 cores)",
+        "single": 2442,
+        "multi": 12727
+    },
+    {
+        "name": "Intel Core i5-14500 2.6 GHz (14 cores)",
+        "single": 2514,
+        "multi": 12717
+    },
+    {
+        "name": "AMD Ryzen 5 7500F 3.7 GHz (6 cores)",
+        "single": 2748,
+        "multi": 12571
+    },
+    {
+        "name": "AMD Ryzen AI 9 365 2.0 GHz (10 cores)",
+        "single": 2488,
+        "multi": 12463
+    },
+    {
+        "name": "Intel Core i5-13600 2.7 GHz (14 cores)",
+        "single": 2516,
+        "multi": 12399
+    },
+    {
+        "name": "Intel Core i5-12600KF 3.7 GHz (10 cores)",
+        "single": 2519,
+        "multi": 12273
+    },
+    {
+        "name": "AMD Ryzen 5 7600 3.8 GHz (6 cores)",
+        "single": 2751,
+        "multi": 12201
+    },
+    {
+        "name": "Intel Core i5-13500 2.5 GHz (14 cores)",
+        "single": 2419,
+        "multi": 12152
+    },
+    {
+        "name": "Intel Core i5-14500HX 2.6 GHz (14 cores)",
+        "single": 2289,
+        "multi": 12051
+    },
+    {
+        "name": "AMD Ryzen 9 5950X 3.4 GHz (16 cores)",
+        "single": 2208,
+        "multi": 12016
+    },
+    {
+        "name": "Intel Core i7-12700E 2.1 GHz (12 cores)",
+        "single": 2202,
+        "multi": 11981
+    },
+    {
+        "name": "Intel Core i9-10980XE 3.0 GHz (18 cores)",
+        "single": 1583,
+        "multi": 11979
+    },
+    {
+        "name": "Intel Core Ultra 9 185H 2.3 GHz (16 cores)",
+        "single": 2224,
+        "multi": 11869
+    },
+    {
+        "name": "Intel Core i5-12600K 3.7 GHz (10 cores)",
+        "single": 2478,
+        "multi": 11859
+    },
+    {
+        "name": "Intel Core Ultra 5 225H 1.7 GHz (14 cores)",
+        "single": 2416,
+        "multi": 11837
+    },
+    {
+        "name": "AMD Ryzen 9 5900X 3.7 GHz (12 cores)",
+        "single": 2199,
+        "multi": 11785
+    },
+    {
+        "name": "Intel Core i7-12700F 2.1 GHz (12 cores)",
+        "single": 2387,
+        "multi": 11774
+    },
+    {
+        "name": "Intel Core i7-13700T 1.4 GHz (16 cores)",
+        "single": 2484,
+        "multi": 11638
+    },
+    {
+        "name": "Intel Core i9-12900T 1.4 GHz (16 cores)",
+        "single": 2273,
+        "multi": 11609
+    },
+    {
+        "name": "AMD Ryzen 9 7940HS 4.0 GHz (8 cores)",
+        "single": 2445,
+        "multi": 11478
+    },
+    {
+        "name": "AMD Ryzen 9 8945HS 4.0 GHz (8 cores)",
+        "single": 2365,
+        "multi": 11449
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 7645 3.8 GHz (6 cores)",
+        "single": 2642,
+        "multi": 11396
+    },
+    {
+        "name": "AMD Ryzen AI 7 350 2.0 GHz (8 cores)",
+        "single": 2486,
+        "multi": 11368
+    },
+    {
+        "name": "Intel Core i9-9980XE 3.0 GHz (18 cores)",
+        "single": 1434,
+        "multi": 11266
+    },
+    {
+        "name": "Intel Core i9-11900K 3.5 GHz (8 cores)",
+        "single": 2419,
+        "multi": 11246
+    },
+    {
+        "name": "AMD Ryzen 5 7645HX 4.0 GHz (6 cores)",
+        "single": 2588,
+        "multi": 11193
+    },
+    {
+        "name": "Intel Core i9-7980XE 2.6 GHz (18 cores)",
+        "single": 1429,
+        "multi": 11111
+    },
+    {
+        "name": "Intel Core i9-10920X 3.5 GHz (12 cores)",
+        "single": 1662,
+        "multi": 11090
+    },
+    {
+        "name": "AMD Ryzen 7 5800X3D 3.4 GHz (8 cores)",
+        "single": 2117,
+        "multi": 11048
+    },
+    {
+        "name": "Intel Core i5-14400F 2.5 GHz (10 cores)",
+        "single": 2319,
+        "multi": 11042
+    },
+    {
+        "name": "AMD Ryzen 7 8845HS 3.8 GHz (8 cores)",
+        "single": 2332,
+        "multi": 11038
+    },
+    {
+        "name": "AMD Ryzen 7 7840HS 3.8 GHz (8 cores)",
+        "single": 2354,
+        "multi": 11009
+    },
+    {
+        "name": "Intel Core i7-12700 2.1 GHz (8 cores)",
+        "single": 2375,
+        "multi": 10938
+    },
+    {
+        "name": "AMD Ryzen 9 PRO 7940HS 4.0 GHz (8 cores)",
+        "single": 2323,
+        "multi": 10914
+    },
+    {
+        "name": "AMD Ryzen 5 8600G 4.3 GHz (6 cores)",
+        "single": 2493,
+        "multi": 10857
+    },
+    {
+        "name": "Intel Core i5-13400F 2.5 GHz (10 cores)",
+        "single": 2291,
+        "multi": 10834
+    },
+    {
+        "name": "Intel Core i5-13600T 1.8 GHz (14 cores)",
+        "single": 2399,
+        "multi": 10814
+    },
+    {
+        "name": "AMD Ryzen 9 3950X 3.5 GHz (16 cores)",
+        "single": 1722,
+        "multi": 10647
+    },
+    {
+        "name": "Intel Core i5-14400 2.5 GHz (10 cores)",
+        "single": 2320,
+        "multi": 10631
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 7840HS 3.8 GHz (8 cores)",
+        "single": 2233,
+        "multi": 10568
+    },
+    {
+        "name": "AMD Ryzen 9 5900 3.0 GHz (12 cores)",
+        "single": 2118,
+        "multi": 10564
+    },
+    {
+        "name": "Intel Core i9-9960X 3.1 GHz (16 cores)",
+        "single": 1383,
+        "multi": 10552
+    },
+    {
+        "name": "Intel Core i9-7940X 3.1 GHz (14 cores)",
+        "single": 1439,
+        "multi": 10473
+    },
+    {
+        "name": "Intel Core i9-9940X 3.3 GHz (14 cores)",
+        "single": 1455,
+        "multi": 10472
+    },
+    {
+        "name": "Intel Core i9-10940X 3.3 GHz (14 cores)",
+        "single": 1555,
+        "multi": 10447
+    },
+    {
+        "name": "Intel Core i5-13500E 2.4 GHz (14 cores)",
+        "single": 2440,
+        "multi": 10433
+    },
+    {
+        "name": "Intel Core i9-7960X 2.8 GHz (16 cores)",
+        "single": 1326,
+        "multi": 10333
+    },
+    {
+        "name": "AMD Ryzen 7 7840U 3.3 GHz (8 cores)",
+        "single": 2262,
+        "multi": 10330
+    },
+    {
+        "name": "Intel Core i7-11700KF 3.6 GHz (8 cores)",
+        "single": 2275,
+        "multi": 10292
+    },
+    {
+        "name": "Intel Core i9-12900E 2.3 GHz (16 cores)",
+        "single": 1775,
+        "multi": 10280
+    },
+    {
+        "name": "AMD Ryzen 7 5800X 3.8 GHz (8 cores)",
+        "single": 2194,
+        "multi": 10161
+    },
+    {
+        "name": "AMD Ryzen 7 5700X3D 3.0 GHz (8 cores)",
+        "single": 1922,
+        "multi": 10105
+    },
+    {
+        "name": "Intel Core i5-13400 2.5 GHz (10 cores)",
+        "single": 2273,
+        "multi": 9979
+    },
+    {
+        "name": "Intel Core i9-11900KF 3.5 GHz (8 cores)",
+        "single": 2319,
+        "multi": 9971
+    },
+    {
+        "name": "AMD Ryzen 9 3900XT 3.8 GHz (12 cores)",
+        "single": 1736,
+        "multi": 9919
+    },
+    {
+        "name": "AMD Ryzen 9 3900X 3.8 GHz (12 cores)",
+        "single": 1704,
+        "multi": 9909
+    },
+    {
+        "name": "Intel Core i7-11700K 3.6 GHz (8 cores)",
+        "single": 2243,
+        "multi": 9870
+    },
+    {
+        "name": "AMD Ryzen 7 5700X 3.4 GHz (8 cores)",
+        "single": 2146,
+        "multi": 9701
+    },
+    {
+        "name": "Intel Core Ultra 7 268V 2.2 GHz (8 cores)",
+        "single": 2437,
+        "multi": 9687
+    },
+    {
+        "name": "Intel Core Ultra 7 258V 2.2 GHz (8 cores)",
+        "single": 2419,
+        "multi": 9660
+    },
+    {
+        "name": "Intel Core i5-14500T 1.7 GHz (14 cores)",
+        "single": 2372,
+        "multi": 9647
+    },
+    {
+        "name": "Intel Core i5-12600 3.3 GHz (6 cores)",
+        "single": 2384,
+        "multi": 9644
+    },
+    {
+        "name": "Intel Core Ultra 7 256V 2.2 GHz (8 cores)",
+        "single": 2414,
+        "multi": 9643
+    },
+    {
+        "name": "AMD Ryzen Z1 Extreme 3.3 GHz (8 cores)",
+        "single": 2166,
+        "multi": 9592
+    },
+    {
+        "name": "AMD Ryzen 9 PRO 6950H 3.3 GHz (8 cores)",
+        "single": 1989,
+        "multi": 9557
+    },
+    {
+        "name": "Intel Core i7-12700T 1.4 GHz (12 cores)",
+        "single": 2254,
+        "multi": 9531
+    },
+    {
+        "name": "Intel Core i9-11900F 2.5 GHz (8 cores)",
+        "single": 2236,
+        "multi": 9516
+    },
+    {
+        "name": "AMD Ryzen 9 3900 3.1 GHz (12 cores)",
+        "single": 1670,
+        "multi": 9511
+    },
+    {
+        "name": "Intel Core i9-9920X 3.5 GHz (12 cores)",
+        "single": 1401,
+        "multi": 9491
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 5845 3.4 GHz (8 cores)",
+        "single": 2137,
+        "multi": 9464
+    },
+    {
+        "name": "Intel Core i9-10900X 3.7 GHz (10 cores)",
+        "single": 1573,
+        "multi": 9462
+    },
+    {
+        "name": "AMD Ryzen 9 6900HX 3.3 GHz (8 cores)",
+        "single": 1978,
+        "multi": 9456
+    },
+    {
+        "name": "AMD Ryzen 5 8500G 3.5 GHz (6 cores)",
+        "single": 2354,
+        "multi": 9444
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 7840U 3.3 GHz (8 cores)",
+        "single": 2140,
+        "multi": 9405
+    },
+    {
+        "name": "AMD Ryzen 5 5600X3D 3.3 GHz (6 cores)",
+        "single": 2087,
+        "multi": 9386
+    },
+    {
+        "name": "AMD Ryzen 7 8840U 3.3 GHz (8 cores)",
+        "single": 2182,
+        "multi": 9328
+    },
+    {
+        "name": "AMD Ryzen 5 7640HS 4.3 GHz (6 cores)",
+        "single": 2307,
+        "multi": 9295
+    },
+    {
+        "name": "AMD Ryzen AI 5 340 w/ Radeon 840M 2.0 GHz (6 cores)",
+        "single": 2364,
+        "multi": 9241
+    },
+    {
+        "name": "Intel Core i9-7920X 2.9 GHz (12 cores)",
+        "single": 1387,
+        "multi": 9228
+    },
+    {
+        "name": "AMD Ryzen 9 PRO 3900 3.1 GHz (12 cores)",
+        "single": 1686,
+        "multi": 9214
+    },
+    {
+        "name": "Intel Core i9-11900 2.5 GHz (8 cores)",
+        "single": 2191,
+        "multi": 9211
+    },
+    {
+        "name": "Intel Core i9-10900KF 3.7 GHz (10 cores)",
+        "single": 1785,
+        "multi": 9192
+    },
+    {
+        "name": "Intel Core i9-10900K 3.7 GHz (10 cores)",
+        "single": 1780,
+        "multi": 9168
+    },
+    {
+        "name": "AMD Ryzen 9 PRO 5945 3.0 GHz (12 cores)",
+        "single": 2175,
+        "multi": 9148
+    },
+    {
+        "name": "Intel Core i5-12400F 2.5 GHz (6 cores)",
+        "single": 2218,
+        "multi": 9125
+    },
+    {
+        "name": "Intel Core i9-9900X 3.5 GHz (10 cores)",
+        "single": 1431,
+        "multi": 9110
+    },
+    {
+        "name": "Intel Core i5-12500 3.0 GHz (6 cores)",
+        "single": 2319,
+        "multi": 9033
+    },
+    {
+        "name": "AMD Ryzen 7 8840HS 3.3 GHz (8 cores)",
+        "single": 2064,
+        "multi": 9020
+    },
+    {
+        "name": "Intel Core i9-10850K 3.6 GHz (10 cores)",
+        "single": 1758,
+        "multi": 9020
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 7640HS 4.3 GHz (6 cores)",
+        "single": 2218,
+        "multi": 9013
+    },
+    {
+        "name": "Intel Core i7-6950X 3.0 GHz (10 cores)",
+        "single": 1379,
+        "multi": 8964
+    },
+    {
+        "name": "AMD Ryzen 7 5700G 3.8 GHz (8 cores)",
+        "single": 2013,
+        "multi": 8947
+    },
+    {
+        "name": "Intel Core i5-13500T 1.6 GHz (14 cores)",
+        "single": 2278,
+        "multi": 8931
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 6850H 3.2 GHz (8 cores)",
+        "single": 1893,
+        "multi": 8909
+    },
+    {
+        "name": "Intel Core i5-12400 2.5 GHz (6 cores)",
+        "single": 2207,
+        "multi": 8871
+    },
+    {
+        "name": "Intel Core i5-12500E 2.9 GHz (6 cores)",
+        "single": 1884,
+        "multi": 8864
+    },
+    {
+        "name": "AMD Ryzen 7 6800H 3.2 GHz (8 cores)",
+        "single": 1845,
+        "multi": 8854
+    },
+    {
+        "name": "Intel Core i9-7900X 3.3 GHz (10 cores)",
+        "single": 1432,
+        "multi": 8825
+    },
+    {
+        "name": "Intel Core Ultra 5 226V 2.1 GHz (8 cores)",
+        "single": 2226,
+        "multi": 8792
+    },
+    {
+        "name": "AMD Ryzen 7 7735HS 3.2 GHz (8 cores)",
+        "single": 1903,
+        "multi": 8769
+    },
+    {
+        "name": "AMD Ryzen 7 5700 3.7 GHz (8 cores)",
+        "single": 1998,
+        "multi": 8765
+    },
+    {
+        "name": "AMD Ryzen 9 PRO 6950HS 3.3 GHz (8 cores)",
+        "single": 1903,
+        "multi": 8756
+    },
+    {
+        "name": "AMD Ryzen 7 5800 3.4 GHz (8 cores)",
+        "single": 2080,
+        "multi": 8741
+    },
+    {
+        "name": "AMD Ryzen 9 6900HS 3.3 GHz (8 cores)",
+        "single": 1843,
+        "multi": 8720
+    },
+    {
+        "name": "Intel Core i9-11900T 1.5 GHz (8 cores)",
+        "single": 2197,
+        "multi": 8689
+    },
+    {
+        "name": "Intel Core i9-13900E 1.8 GHz (24 cores)",
+        "single": 1683,
+        "multi": 8677
+    },
+    {
+        "name": "Intel Core i7-11700F 2.5 GHz (8 cores)",
+        "single": 2120,
+        "multi": 8665
+    },
+    {
+        "name": "AMD Ryzen 5 5600X 3.7 GHz (6 cores)",
+        "single": 2110,
+        "multi": 8662
+    },
+    {
+        "name": "AMD Ryzen 7 6800HS 3.2 GHz (8 cores)",
+        "single": 1810,
+        "multi": 8631
+    },
+    {
+        "name": "Intel Core i5-11600KF 3.9 GHz (6 cores)",
+        "single": 2224,
+        "multi": 8630
+    },
+    {
+        "name": "AMD Ryzen 5 5600 3.5 GHz (6 cores)",
+        "single": 2054,
+        "multi": 8605
+    },
+    {
+        "name": "Intel Core i7-11700 2.5 GHz (8 cores)",
+        "single": 2110,
+        "multi": 8583
+    },
+    {
+        "name": "Intel Core i7-11850HE 2.6 GHz (8 cores)",
+        "single": 1984,
+        "multi": 8576
+    },
+    {
+        "name": "Intel Core i9-9900KS 4.0 GHz (8 cores)",
+        "single": 1789,
+        "multi": 8571
+    },
+    {
+        "name": "Intel Core i5-11600K 3.9 GHz (6 cores)",
+        "single": 2209,
+        "multi": 8563
+    },
+    {
+        "name": "AMD Ryzen 7 3800XT 3.9 GHz (8 cores)",
+        "single": 1771,
+        "multi": 8528
+    },
+    {
+        "name": "Intel Core i5-13400T 1.3 GHz (10 cores)",
+        "single": 2170,
+        "multi": 8519
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 250 3.3 GHz (8 cores)",
+        "single": 2105,
+        "multi": 8425
+    },
+    {
+        "name": "Intel Core i9-10900F 2.8 GHz (10 cores)",
+        "single": 1702,
+        "multi": 8414
+    },
+    {
+        "name": "AMD Ryzen 5 7640U 3.5 GHz (6 cores)",
+        "single": 2101,
+        "multi": 8408
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 6850HS 3.2 GHz (8 cores)",
+        "single": 1848,
+        "multi": 8408
+    },
+    {
+        "name": "Intel Core i9-10910 3.6 GHz (10 cores)",
+        "single": 1728,
+        "multi": 8396
+    },
+    {
+        "name": "AMD Ryzen 5 7540U 3.2 GHz (6 cores)",
+        "single": 2269,
+        "multi": 8342
+    },
+    {
+        "name": "Intel Core Ultra 5 135U 2.1 GHz (12 cores)",
+        "single": 1948,
+        "multi": 8342
+    },
+    {
+        "name": "Intel Core i9-10900 2.8 GHz (10 cores)",
+        "single": 1714,
+        "multi": 8298
+    },
+    {
+        "name": "AMD Ryzen 7 3800X 3.9 GHz (8 cores)",
+        "single": 1704,
+        "multi": 8240
+    },
+    {
+        "name": "AMD Ryzen Z1 3.2 GHz (6 cores)",
+        "single": 2230,
+        "multi": 8198
+    },
+    {
+        "name": "Intel Core i9-9900KF 3.6 GHz (8 cores)",
+        "single": 1723,
+        "multi": 8177
+    },
+    {
+        "name": "Intel Core i9-10900E 2.8 GHz (10 cores)",
+        "single": 1575,
+        "multi": 8162
+    },
+    {
+        "name": "Intel Core i3-14100F 3.5 GHz (4 cores)",
+        "single": 2390,
+        "multi": 8150
+    },
+    {
+        "name": "Intel Core i7-10700KF 3.8 GHz (8 cores)",
+        "single": 1722,
+        "multi": 8127
+    },
+    {
+        "name": "Intel Core i7-10700K 3.8 GHz (8 cores)",
+        "single": 1719,
+        "multi": 8114
+    },
+    {
+        "name": "AMD Ryzen 7 3700X 3.6 GHz (8 cores)",
+        "single": 1673,
+        "multi": 8088
+    },
+    {
+        "name": "Intel Core i9-9900K 3.6 GHz (8 cores)",
+        "single": 1703,
+        "multi": 8059
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 3700 3.6 GHz (8 cores)",
+        "single": 1652,
+        "multi": 7993
+    },
+    {
+        "name": "Intel Core Ultra 7 165U 1.7 GHz (12 cores)",
+        "single": 1966,
+        "multi": 7989
+    },
+    {
+        "name": "AMD Ryzen 5 8640U 3.5 GHz (6 cores)",
+        "single": 2061,
+        "multi": 7974
+    },
+    {
+        "name": "AMD Ryzen 5 5600GT 3.6 GHz (6 cores)",
+        "single": 2043,
+        "multi": 7973
+    },
+    {
+        "name": "Intel Core i5-12500TE 1.9 GHz (6 cores)",
+        "single": 1974,
+        "multi": 7927
+    },
+    {
+        "name": "Intel Core i5-11600 2.8 GHz (6 cores)",
+        "single": 2102,
+        "multi": 7923
+    },
+    {
+        "name": "AMD Ryzen 5 8640HS 3.5 GHz (6 cores)",
+        "single": 2121,
+        "multi": 7911
+    },
+    {
+        "name": "Intel Core i7-11850H 2.5 GHz (8 cores)",
+        "single": 1911,
+        "multi": 7814
+    },
+    {
+        "name": "Intel Core i7-7820X 3.6 GHz (8 cores)",
+        "single": 1417,
+        "multi": 7812
+    },
+    {
+        "name": "Intel Core i7-11800H 2.3 GHz (8 cores)",
+        "single": 1896,
+        "multi": 7799
+    },
+    {
+        "name": "AMD Ryzen 9 5980HX 3.3 GHz (8 cores)",
+        "single": 1928,
+        "multi": 7732
+    },
+    {
+        "name": "Intel Core Ultra 5 134U 700 MHz (12 cores)",
+        "single": 1970,
+        "multi": 7725
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 5750G 3.8 GHz (8 cores)",
+        "single": 1974,
+        "multi": 7718
+    },
+    {
+        "name": "AMD Ryzen 5 5600G 3.9 GHz (6 cores)",
+        "single": 1931,
+        "multi": 7670
+    },
+    {
+        "name": "Intel Core i3-12100E 3.2 GHz (4 cores)",
+        "single": 2202,
+        "multi": 7661
+    },
+    {
+        "name": "AMD Ryzen 7 7735U 2.7 GHz (8 cores)",
+        "single": 1777,
+        "multi": 7657
+    },
+    {
+        "name": "AMD Ryzen 5 5500 3.6 GHz (6 cores)",
+        "single": 1872,
+        "multi": 7650
+    },
+    {
+        "name": "Intel Core i3-14100 3.5 GHz (4 cores)",
+        "single": 2382,
+        "multi": 7648
+    },
+    {
+        "name": "AMD Ryzen 9 5900HX 3.3 GHz (8 cores)",
+        "single": 1847,
+        "multi": 7597
+    },
+    {
+        "name": "Intel Core i5-11400F 2.6 GHz (6 cores)",
+        "single": 1978,
+        "multi": 7588
+    },
+    {
+        "name": "Intel Core Ultra 5 125U 1.3 GHz (12 cores)",
+        "single": 1845,
+        "multi": 7587
+    },
+    {
+        "name": "Intel Core i7-9800X 3.8 GHz (8 cores)",
+        "single": 1395,
+        "multi": 7587
+    },
+    {
+        "name": "Intel Core i3-13100F 3.4 GHz (4 cores)",
+        "single": 2263,
+        "multi": 7580
+    },
+    {
+        "name": "Intel Core i5-12500T 2.0 GHz (6 cores)",
+        "single": 2152,
+        "multi": 7561
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 4750G 3.6 GHz (8 cores)",
+        "single": 1627,
+        "multi": 7549
+    },
+    {
+        "name": "AMD Ryzen 5 6600H 3.3 GHz (6 cores)",
+        "single": 1826,
+        "multi": 7498
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 7540U 3.2 GHz (6 cores)",
+        "single": 2069,
+        "multi": 7486
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 6850U 2.7 GHz (8 cores)",
+        "single": 1748,
+        "multi": 7438
+    },
+    {
+        "name": "Intel Core i7-5960X 3.0 GHz (8 cores)",
+        "single": 1303,
+        "multi": 7429
+    },
+    {
+        "name": "AMD Ryzen 7 6800U 2.7 GHz (8 cores)",
+        "single": 1712,
+        "multi": 7417
+    },
+    {
+        "name": "Intel Core i3-12100F 3.3 GHz (4 cores)",
+        "single": 2218,
+        "multi": 7382
+    },
+    {
+        "name": "Intel Core i5-12600T 2.1 GHz (6 cores)",
+        "single": 2043,
+        "multi": 7345
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 6650H 3.3 GHz (6 cores)",
+        "single": 1838,
+        "multi": 7336
+    },
+    {
+        "name": "Intel Core i7-12700TE 1.4 GHz (12 cores)",
+        "single": 1593,
+        "multi": 7319
+    },
+    {
+        "name": "AMD Ryzen 7 7736U 2.7 GHz (8 cores)",
+        "single": 1741,
+        "multi": 7301
+    },
+    {
+        "name": "Intel Core i7-6900K 3.2 GHz (8 cores)",
+        "single": 1280,
+        "multi": 7297
+    },
+    {
+        "name": "Intel Core i9-9900 3.1 GHz (8 cores)",
+        "single": 1616,
+        "multi": 7289
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 5650G 3.9 GHz (6 cores)",
+        "single": 1908,
+        "multi": 7282
+    },
+    {
+        "name": "Intel Core i7-10700F 2.9 GHz (8 cores)",
+        "single": 1639,
+        "multi": 7271
+    },
+    {
+        "name": "Intel Core i7-9700K 3.6 GHz (8 cores)",
+        "single": 1701,
+        "multi": 7269
+    },
+    {
+        "name": "AMD Ryzen 5 3600XT 3.8 GHz (6 cores)",
+        "single": 1728,
+        "multi": 7256
+    },
+    {
+        "name": "Intel Core i5-11400 2.6 GHz (6 cores)",
+        "single": 1958,
+        "multi": 7249
+    },
+    {
+        "name": "Intel Core i7-10700TE 2.0 GHz (8 cores)",
+        "single": 1496,
+        "multi": 7247
+    },
+    {
+        "name": "Intel Core 7 150U 1.8 GHz (10 cores)",
+        "single": 2100,
+        "multi": 7239
+    },
+    {
+        "name": "Intel Core i5-11500 2.7 GHz (6 cores)",
+        "single": 2001,
+        "multi": 7227
+    },
+    {
+        "name": "Intel Core i3-13100 3.4 GHz (4 cores)",
+        "single": 2248,
+        "multi": 7226
+    },
+    {
+        "name": "Intel Core i3-12300 3.5 GHz (4 cores)",
+        "single": 2222,
+        "multi": 7213
+    },
+    {
+        "name": "AMD Ryzen 5 220 3.2 GHz (6 cores)",
+        "single": 2166,
+        "multi": 7208
+    },
+    {
+        "name": "AMD Ryzen 7 5800H 3.2 GHz (8 cores)",
+        "single": 1749,
+        "multi": 7163
+    },
+    {
+        "name": "Intel Core i7-9700KF 3.6 GHz (8 cores)",
+        "single": 1689,
+        "multi": 7129
+    },
+    {
+        "name": "Intel Core i5-12400T 1.8 GHz (6 cores)",
+        "single": 2040,
+        "multi": 7125
+    },
+    {
+        "name": "Intel Core i7-10700 2.9 GHz (8 cores)",
+        "single": 1626,
+        "multi": 7122
+    },
+    {
+        "name": "AMD Ryzen 7 5700GE 3.2 GHz (8 cores)",
+        "single": 2002,
+        "multi": 7116
+    },
+    {
+        "name": "Intel Core i7-8086K 4.0 GHz (6 cores)",
+        "single": 1714,
+        "multi": 7080
+    },
+    {
+        "name": "Intel Core 5 120U 1.4 GHz (10 cores)",
+        "single": 2109,
+        "multi": 7076
+    },
+    {
+        "name": "AMD Ryzen 5 3600X 3.8 GHz (6 cores)",
+        "single": 1666,
+        "multi": 7074
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 5650GE 3.4 GHz (6 cores)",
+        "single": 1939,
+        "multi": 7059
+    },
+    {
+        "name": "Intel Core i3-13100E 3.3 GHz (4 cores)",
+        "single": 2017,
+        "multi": 7058
+    },
+    {
+        "name": "AMD Ryzen 5 7535HS 3.3 GHz (6 cores)",
+        "single": 1763,
+        "multi": 6992
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 5750GE 3.2 GHz (8 cores)",
+        "single": 1912,
+        "multi": 6978
+    },
+    {
+        "name": "Intel Core i5-11600T 1.7 GHz (6 cores)",
+        "single": 1843,
+        "multi": 6906
+    },
+    {
+        "name": "AMD Ryzen 5 3600 3.6 GHz (6 cores)",
+        "single": 1613,
+        "multi": 6897
+    },
+    {
+        "name": "Intel Core i3-12300T 2.3 GHz (4 cores)",
+        "single": 2122,
+        "multi": 6892
+    },
+    {
+        "name": "AMD Ryzen 7 5800U 1.9 GHz (8 cores)",
+        "single": 1739,
+        "multi": 6873
+    },
+    {
+        "name": "Intel Core i5-10600K 4.1 GHz (6 cores)",
+        "single": 1687,
+        "multi": 6847
+    },
+    {
+        "name": "Intel Core i5-10600KF 4.1 GHz (6 cores)",
+        "single": 1681,
+        "multi": 6771
+    },
+    {
+        "name": "Intel Core i3-12100 3.3 GHz (4 cores)",
+        "single": 2146,
+        "multi": 6763
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 215 3.2 GHz (6 cores)",
+        "single": 2010,
+        "multi": 6731
+    },
+    {
+        "name": "AMD Ryzen 5 6600U 2.9 GHz (6 cores)",
+        "single": 1698,
+        "multi": 6694
+    },
+    {
+        "name": "Intel Core i7-11700T 1.4 GHz (8 cores)",
+        "single": 1861,
+        "multi": 6665
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 3600 3.6 GHz (6 cores)",
+        "single": 1622,
+        "multi": 6630
+    },
+    {
+        "name": "AMD Ryzen 9 4900H 3.3 GHz (8 cores)",
+        "single": 1550,
+        "multi": 6617
+    },
+    {
+        "name": "Intel Core i7-10875H 2.3 GHz (8 cores)",
+        "single": 1523,
+        "multi": 6583
+    },
+    {
+        "name": "Intel Core i7-8700K 3.7 GHz (6 cores)",
+        "single": 1622,
+        "multi": 6565
+    },
+    {
+        "name": "Intel Core i9-10900T 1.9 GHz (10 cores)",
+        "single": 1483,
+        "multi": 6558
+    },
+    {
+        "name": "Intel Core i7-11600H 2.9 GHz (6 cores)",
+        "single": 1924,
+        "multi": 6522
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 6650U 2.9 GHz (6 cores)",
+        "single": 1708,
+        "multi": 6519
+    },
+    {
+        "name": "AMD Ryzen 5 7535U 2.9 GHz (6 cores)",
+        "single": 1748,
+        "multi": 6511
+    },
+    {
+        "name": "Intel Core i9-9900T 2.1 GHz (8 cores)",
+        "single": 1477,
+        "multi": 6502
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 6860Z 2.7 GHz (8 cores)",
+        "single": 1482,
+        "multi": 6497
+    },
+    {
+        "name": "AMD Ryzen 7 4800HS 2.9 GHz (8 cores)",
+        "single": 1520,
+        "multi": 6486
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 4750GE 3.1 GHz (8 cores)",
+        "single": 1612,
+        "multi": 6466
+    },
+    {
+        "name": "AMD Ryzen 7 5825U 2.0 GHz (8 cores)",
+        "single": 1719,
+        "multi": 6419
+    },
+    {
+        "name": "Intel Core i5-11400H 2.7 GHz (6 cores)",
+        "single": 1824,
+        "multi": 6414
+    },
+    {
+        "name": "Intel Core i7-9700F 3.0 GHz (8 cores)",
+        "single": 1585,
+        "multi": 6399
+    },
+    {
+        "name": "AMD Ryzen 9 4900HS 3.0 GHz (8 cores)",
+        "single": 1454,
+        "multi": 6392
+    },
+    {
+        "name": "Intel Core i9-9980HK 2.4 GHz (8 cores)",
+        "single": 1415,
+        "multi": 6333
+    },
+    {
+        "name": "Intel Core i9-10885H 2.4 GHz (8 cores)",
+        "single": 1482,
+        "multi": 6321
+    },
+    {
+        "name": "AMD Ryzen 5 5560U 2.3 GHz (6 cores)",
+        "single": 1663,
+        "multi": 6295
+    },
+    {
+        "name": "Intel Core i5-10600 3.3 GHz (6 cores)",
+        "single": 1623,
+        "multi": 6255
+    },
+    {
+        "name": "AMD Ryzen 5 5600GE 3.4 GHz (6 cores)",
+        "single": 1886,
+        "multi": 6253
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 2700X 3.6 GHz (8 cores)",
+        "single": 1255,
+        "multi": 6243
+    },
+    {
+        "name": "AMD Ryzen 5 4500 3.6 GHz (6 cores)",
+        "single": 1560,
+        "multi": 6229
+    },
+    {
+        "name": "Intel Core i7-1260U 1.1 GHz (10 cores)",
+        "single": 1918,
+        "multi": 6226
+    },
+    {
+        "name": "Intel Core i7-1265U 1.8 GHz (10 cores)",
+        "single": 1912,
+        "multi": 6221
+    },
+    {
+        "name": "Intel Core i7-9700 3.0 GHz (8 cores)",
+        "single": 1570,
+        "multi": 6219
+    },
+    {
+        "name": "Intel Core i5-9600K 3.7 GHz (6 cores)",
+        "single": 1678,
+        "multi": 6202
+    },
+    {
+        "name": "AMD Ryzen 7 7730U 2.0 GHz (8 cores)",
+        "single": 1630,
+        "multi": 6198
+    },
+    {
+        "name": "Intel Core i5-11500H 2.9 GHz (6 cores)",
+        "single": 1794,
+        "multi": 6190
+    },
+    {
+        "name": "Intel Core i7-10870H 2.2 GHz (8 cores)",
+        "single": 1458,
+        "multi": 6160
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 5850U 1.9 GHz (8 cores)",
+        "single": 1669,
+        "multi": 6135
+    },
+    {
+        "name": "Intel Core i7-7800X 3.5 GHz (6 cores)",
+        "single": 1343,
+        "multi": 6135
+    },
+    {
+        "name": "AMD Ryzen 7 2700X 3.7 GHz (8 cores)",
+        "single": 1254,
+        "multi": 6114
+    },
+    {
+        "name": "Intel Core i9-9880H 2.3 GHz (8 cores)",
+        "single": 1366,
+        "multi": 6114
+    },
+    {
+        "name": "AMD Ryzen 5 4600G 3.7 GHz (6 cores)",
+        "single": 1578,
+        "multi": 6109
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 4650G 3.7 GHz (6 cores)",
+        "single": 1563,
+        "multi": 6108
+    },
+    {
+        "name": "Intel Core i5-1345URE 1.4 GHz (10 cores)",
+        "single": 1893,
+        "multi": 6098
+    },
+    {
+        "name": "AMD Ryzen 7 4800H 2.9 GHz (8 cores)",
+        "single": 1481,
+        "multi": 6077
+    },
+    {
+        "name": "Intel Core i3-12100T 2.2 GHz (4 cores)",
+        "single": 1964,
+        "multi": 6072
+    },
+    {
+        "name": "Intel Core i5-11260H 2.6 GHz (6 cores)",
+        "single": 1732,
+        "multi": 6058
+    },
+    {
+        "name": "Intel Core i7-8700 3.2 GHz (6 cores)",
+        "single": 1535,
+        "multi": 5958
+    },
+    {
+        "name": "Intel Core i3-13100TE 2.4 GHz (4 cores)",
+        "single": 1805,
+        "multi": 5905
+    },
+    {
+        "name": "Intel Core i5-9600KF 3.7 GHz (6 cores)",
+        "single": 1633,
+        "multi": 5898
+    },
+    {
+        "name": "AMD Ryzen 5 3500X 3.6 GHz (6 cores)",
+        "single": 1571,
+        "multi": 5884
+    },
+    {
+        "name": "AMD Ryzen 3 3300X 3.8 GHz (4 cores)",
+        "single": 1701,
+        "multi": 5880
+    },
+    {
+        "name": "Intel Core i5-11500T 1.5 GHz (6 cores)",
+        "single": 1677,
+        "multi": 5799
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 7530U 2.0 GHz (6 cores)",
+        "single": 1680,
+        "multi": 5784
+    },
+    {
+        "name": "Intel Core i5-10400F 2.9 GHz (6 cores)",
+        "single": 1453,
+        "multi": 5779
+    },
+    {
+        "name": "Intel Core i5-8600K 3.6 GHz (6 cores)",
+        "single": 1580,
+        "multi": 5741
+    },
+    {
+        "name": "Intel Core i7-1250U 1.1 GHz (10 cores)",
+        "single": 1652,
+        "multi": 5730
+    },
+    {
+        "name": "Intel Core i7-8700B 3.2 GHz (6 cores)",
+        "single": 1479,
+        "multi": 5720
+    },
+    {
+        "name": "Intel Core i3-10325 3.9 GHz (4 cores)",
+        "single": 1697,
+        "multi": 5712
+    },
+    {
+        "name": "AMD Ryzen 5 5600H 3.3 GHz (6 cores)",
+        "single": 1592,
+        "multi": 5703
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 5875U 2.0 GHz (8 cores)",
+        "single": 1591,
+        "multi": 5701
+    },
+    {
+        "name": "AMD Ryzen 7 1800X 3.6 GHz (8 cores)",
+        "single": 1144,
+        "multi": 5696
+    },
+    {
+        "name": "Intel Core i7-6800K 3.4 GHz (6 cores)",
+        "single": 1237,
+        "multi": 5696
+    },
+    {
+        "name": "Intel Core i7-5930K 3.5 GHz (6 cores)",
+        "single": 1222,
+        "multi": 5676
+    },
+    {
+        "name": "Intel Core i7-9700E 2.6 GHz (8 cores)",
+        "single": 1497,
+        "multi": 5661
+    },
+    {
+        "name": "AMD Ryzen 5 5600U 2.3 GHz (6 cores)",
+        "single": 1609,
+        "multi": 5655
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 7730U 2.0 GHz (8 cores)",
+        "single": 1548,
+        "multi": 5644
+    },
+    {
+        "name": "Intel Core i7-10700T 2.0 GHz (8 cores)",
+        "single": 1418,
+        "multi": 5642
+    },
+    {
+        "name": "Intel Core i5-1235U 1.3 GHz (10 cores)",
+        "single": 1821,
+        "multi": 5626
+    },
+    {
+        "name": "Intel Core i5-1230U 1.0 GHz (10 cores)",
+        "single": 1625,
+        "multi": 5624
+    },
+    {
+        "name": "Intel Core i7-6850K 3.6 GHz (6 cores)",
+        "single": 1253,
+        "multi": 5623
+    },
+    {
+        "name": "AMD Ryzen 5 7530U 2.0 GHz (6 cores)",
+        "single": 1631,
+        "multi": 5611
+    },
+    {
+        "name": "Intel Core i5-10500E 3.1 GHz (6 cores)",
+        "single": 1324,
+        "multi": 5595
+    },
+    {
+        "name": "AMD Ryzen 7 4800U 1.8 GHz (8 cores)",
+        "single": 1401,
+        "multi": 5583
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 5650U 2.3 GHz (6 cores)",
+        "single": 1587,
+        "multi": 5577
+    },
+    {
+        "name": "AMD Ryzen 3 7440U 3.0 GHz (4 cores)",
+        "single": 1984,
+        "multi": 5575
+    },
+    {
+        "name": "AMD Ryzen 7 1700X 3.4 GHz (8 cores)",
+        "single": 1099,
+        "multi": 5568
+    },
+    {
+        "name": "Intel Core i5-10400 2.9 GHz (6 cores)",
+        "single": 1450,
+        "multi": 5560
+    },
+    {
+        "name": "Intel Core i5-10500 3.1 GHz (6 cores)",
+        "single": 1528,
+        "multi": 5540
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 4650GE 3.3 GHz (6 cores)",
+        "single": 1519,
+        "multi": 5529
+    },
+    {
+        "name": "AMD Ryzen 7 2700 3.2 GHz (8 cores)",
+        "single": 1116,
+        "multi": 5518
+    },
+    {
+        "name": "Intel Core i7-11370H 3.3 GHz (4 cores)",
+        "single": 1773,
+        "multi": 5493
+    },
+    {
+        "name": "Intel Core i7-11390H 3.4 GHz (4 cores)",
+        "single": 1984,
+        "multi": 5492
+    },
+    {
+        "name": "AMD Ryzen 5 5625U 2.3 GHz (6 cores)",
+        "single": 1584,
+        "multi": 5477
+    },
+    {
+        "name": "Intel Core i5-11400T 1.3 GHz (6 cores)",
+        "single": 1568,
+        "multi": 5472
+    },
+    {
+        "name": "Intel Core i7-5820K 3.3 GHz (6 cores)",
+        "single": 1180,
+        "multi": 5472
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 5675U 2.3 GHz (6 cores)",
+        "single": 1625,
+        "multi": 5455
+    },
+    {
+        "name": "AMD Ryzen 5 3500 3.6 GHz (6 cores)",
+        "single": 1517,
+        "multi": 5417
+    },
+    {
+        "name": "Intel Core i5-10505 3.2 GHz (6 cores)",
+        "single": 1554,
+        "multi": 5416
+    },
+    {
+        "name": "AMD Ryzen 3 5300G 4.0 GHz (4 cores)",
+        "single": 1770,
+        "multi": 5390
+    },
+    {
+        "name": "Intel Core i7-10850H 2.7 GHz (6 cores)",
+        "single": 1451,
+        "multi": 5384
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 5350GE 3.6 GHz (4 cores)",
+        "single": 1783,
+        "multi": 5379
+    },
+    {
+        "name": "Intel Core i7-11375H 3.3 GHz (4 cores)",
+        "single": 1797,
+        "multi": 5377
+    },
+    {
+        "name": "AMD Ryzen 7 5700U 1.8 GHz (8 cores)",
+        "single": 1390,
+        "multi": 5375
+    },
+    {
+        "name": "Intel Core i7-10750H 2.6 GHz (6 cores)",
+        "single": 1452,
+        "multi": 5374
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 5350G 4.0 GHz (4 cores)",
+        "single": 1812,
+        "multi": 5360
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 1700X 3.4 GHz (8 cores)",
+        "single": 1079,
+        "multi": 5354
+    },
+    {
+        "name": "Intel Core i5-11320H 3.2 GHz (4 cores)",
+        "single": 1828,
+        "multi": 5351
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 2700 3.2 GHz (8 cores)",
+        "single": 1112,
+        "multi": 5329
+    },
+    {
+        "name": "Intel Core i7-7740X 4.3 GHz (4 cores)",
+        "single": 1623,
+        "multi": 5277
+    },
+    {
+        "name": "Intel Core i7-1068NG7 2.3 GHz (4 cores)",
+        "single": 1574,
+        "multi": 5272
+    },
+    {
+        "name": "AMD Ryzen 5 2600X 3.6 GHz (6 cores)",
+        "single": 1242,
+        "multi": 5244
+    },
+    {
+        "name": "AMD Ryzen 5 4600H 3.0 GHz (6 cores)",
+        "single": 1386,
+        "multi": 5221
+    },
+    {
+        "name": "Intel Core i9-8950HK 2.9 GHz (6 cores)",
+        "single": 1420,
+        "multi": 5216
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 1700 3.0 GHz (8 cores)",
+        "single": 1041,
+        "multi": 5214
+    },
+    {
+        "name": "Intel Core i7-9700T 2.0 GHz (8 cores)",
+        "single": 1395,
+        "multi": 5204
+    },
+    {
+        "name": "AMD Ryzen 5 4600HS 3.0 GHz (6 cores)",
+        "single": 1304,
+        "multi": 5191
+    },
+    {
+        "name": "Intel Core i7-1185G7 3.0 GHz (4 cores)",
+        "single": 1722,
+        "multi": 5178
+    },
+    {
+        "name": "AMD Ryzen 7 1700 3.0 GHz (8 cores)",
+        "single": 1026,
+        "multi": 5177
+    },
+    {
+        "name": "Intel Core i7-7700K 4.2 GHz (4 cores)",
+        "single": 1598,
+        "multi": 5177
+    },
+    {
+        "name": "Intel Core i5-9500F 3.0 GHz (6 cores)",
+        "single": 1499,
+        "multi": 5165
+    },
+    {
+        "name": "Intel Core i7-1195G7 2.9 GHz (4 cores)",
+        "single": 1791,
+        "multi": 5141
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 4750U 1.7 GHz (8 cores)",
+        "single": 1350,
+        "multi": 5137
+    },
+    {
+        "name": "Intel Core i5-10500H 2.5 GHz (6 cores)",
+        "single": 1449,
+        "multi": 5112
+    },
+    {
+        "name": "AMD Ryzen 3 3100 3.6 GHz (4 cores)",
+        "single": 1492,
+        "multi": 5095
+    },
+    {
+        "name": "Intel Core i5-9600 3.1 GHz (6 cores)",
+        "single": 1537,
+        "multi": 5049
+    },
+    {
+        "name": "Intel Core i7-9850H 2.6 GHz (6 cores)",
+        "single": 1386,
+        "multi": 5043
+    },
+    {
+        "name": "Intel U300E 1.1 GHz (5 cores)",
+        "single": 2007,
+        "multi": 5036
+    },
+    {
+        "name": "Intel Core i5-8600 3.1 GHz (6 cores)",
+        "single": 1461,
+        "multi": 5012
+    },
+    {
+        "name": "Intel Core i3-13100T 2.5 GHz (4 cores)",
+        "single": 1793,
+        "multi": 5011
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 5450U 2.6 GHz (4 cores)",
+        "single": 1579,
+        "multi": 4997
+    },
+    {
+        "name": "Intel Core i5-7640X 4.0 GHz (4 cores)",
+        "single": 1705,
+        "multi": 4987
+    },
+    {
+        "name": "Intel Core i7-9750H 2.6 GHz (6 cores)",
+        "single": 1359,
+        "multi": 4977
+    },
+    {
+        "name": "Intel Core i5-9500 3.0 GHz (6 cores)",
+        "single": 1468,
+        "multi": 4973
+    },
+    {
+        "name": "Intel Core i5-10600T 2.4 GHz (6 cores)",
+        "single": 1374,
+        "multi": 4972
+    },
+    {
+        "name": "AMD Ryzen 7 4700U 2.0 GHz (8 cores)",
+        "single": 1360,
+        "multi": 4969
+    },
+    {
+        "name": "Intel Core i7-5775C 3.3 GHz (4 cores)",
+        "single": 1435,
+        "multi": 4965
+    },
+    {
+        "name": "Intel Core i5-1038NG7 2.0 GHz (4 cores)",
+        "single": 1520,
+        "multi": 4946
+    },
+    {
+        "name": "Intel Core i5-9400F 2.9 GHz (6 cores)",
+        "single": 1408,
+        "multi": 4944
+    },
+    {
+        "name": "Intel Core i7-6700K 4.0 GHz (4 cores)",
+        "single": 1506,
+        "multi": 4938
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 2600 3.4 GHz (6 cores)",
+        "single": 1174,
+        "multi": 4932
+    },
+    {
+        "name": "Intel Core i5-8500B 3.0 GHz (6 cores)",
+        "single": 1386,
+        "multi": 4929
+    },
+    {
+        "name": "AMD Ryzen 5 2600 3.4 GHz (6 cores)",
+        "single": 1163,
+        "multi": 4893
+    },
+    {
+        "name": "Intel Core i5-11300H 3.1 GHz (4 cores)",
+        "single": 1674,
+        "multi": 4878
+    },
+    {
+        "name": "Intel Core i5-8500 3.0 GHz (6 cores)",
+        "single": 1396,
+        "multi": 4868
+    },
+    {
+        "name": "AMD Ryzen 3 4100 3.8 GHz (4 cores)",
+        "single": 1511,
+        "multi": 4866
+    },
+    {
+        "name": "Intel Core i5-8400 2.8 GHz (6 cores)",
+        "single": 1381,
+        "multi": 4864
+    },
+    {
+        "name": "Intel Core i3-12100TE 2.1 GHz (4 cores)",
+        "single": 1954,
+        "multi": 4862
+    },
+    {
+        "name": "Intel Core i7-1165G7 2.8 GHz (4 cores)",
+        "single": 1715,
+        "multi": 4848
+    },
+    {
+        "name": "Intel Core i3-10320 3.8 GHz (4 cores)",
+        "single": 1571,
+        "multi": 4821
+    },
+    {
+        "name": "Intel Core i3-1215U 1.2 GHz (6 cores)",
+        "single": 1812,
+        "multi": 4820
+    },
+    {
+        "name": "Intel Core i5-9400 2.9 GHz (6 cores)",
+        "single": 1394,
+        "multi": 4819
+    },
+    {
+        "name": "Intel Core i7-9750HF 2.6 GHz (6 cores)",
+        "single": 1356,
+        "multi": 4807
+    },
+    {
+        "name": "Intel Core i3-10300 3.7 GHz (4 cores)",
+        "single": 1518,
+        "multi": 4794
+    },
+    {
+        "name": "Intel Core i5-1155G7 2.5 GHz (4 cores)",
+        "single": 1720,
+        "multi": 4793
+    },
+    {
+        "name": "Intel Core i5-1145G7 2.6 GHz (4 cores)",
+        "single": 1654,
+        "multi": 4772
+    },
+    {
+        "name": "AMD Ryzen 5 1600X 3.6 GHz (6 cores)",
+        "single": 1135,
+        "multi": 4757
+    },
+    {
+        "name": "Intel Core i7-8700T 2.4 GHz (6 cores)",
+        "single": 1336,
+        "multi": 4742
+    },
+    {
+        "name": "Intel Core i7-8850H 2.6 GHz (6 cores)",
+        "single": 1343,
+        "multi": 4713
+    },
+    {
+        "name": "Intel Core i5-10500T 2.3 GHz (6 cores)",
+        "single": 1286,
+        "multi": 4688
+    },
+    {
+        "name": "AMD Ryzen 5 4600U 2.1 GHz (6 cores)",
+        "single": 1342,
+        "multi": 4680
+    },
+    {
+        "name": "Intel Core i7-8750H 2.2 GHz (6 cores)",
+        "single": 1310,
+        "multi": 4667
+    },
+    {
+        "name": "Intel Core i7-8569U 2.8 GHz (4 cores)",
+        "single": 1472,
+        "multi": 4664
+    },
+    {
+        "name": "Intel Core i3-10305 3.8 GHz (4 cores)",
+        "single": 1536,
+        "multi": 4654
+    },
+    {
+        "name": "AMD Ryzen 5 1600 3.2 GHz (6 cores)",
+        "single": 1085,
+        "multi": 4640
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 7330U 2.3 GHz (4 cores)",
+        "single": 1585,
+        "multi": 4611
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 4350GE 3.5 GHz (4 cores)",
+        "single": 1446,
+        "multi": 4606
+    },
+    {
+        "name": "Intel Core i7-5950HQ 2.9 GHz (4 cores)",
+        "single": 1353,
+        "multi": 4601
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 4350G 3.8 GHz (4 cores)",
+        "single": 1465,
+        "multi": 4592
+    },
+    {
+        "name": "Intel Core i3-10105F 3.7 GHz (4 cores)",
+        "single": 1481,
+        "multi": 4589
+    },
+    {
+        "name": "Intel Core i7-8809G 3.1 GHz (4 cores)",
+        "single": 1401,
+        "multi": 4587
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 4650U 2.1 GHz (6 cores)",
+        "single": 1314,
+        "multi": 4559
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 5475U 2.7 GHz (4 cores)",
+        "single": 1621,
+        "multi": 4537
+    },
+    {
+        "name": "AMD Ryzen 5 5500U 2.1 GHz (6 cores)",
+        "single": 1297,
+        "multi": 4530
+    },
+    {
+        "name": "Intel Core i5-1135G7 2.4 GHz (4 cores)",
+        "single": 1592,
+        "multi": 4497
+    },
+    {
+        "name": "Intel Core i3-10100F 3.6 GHz (4 cores)",
+        "single": 1449,
+        "multi": 4495
+    },
+    {
+        "name": "Intel Core i7-7700 3.6 GHz (4 cores)",
+        "single": 1406,
+        "multi": 4487
+    },
+    {
+        "name": "Intel Core i5-9500E 3.0 GHz (6 cores)",
+        "single": 1281,
+        "multi": 4438
+    },
+    {
+        "name": "Intel Core i5-10400T 2.0 GHz (6 cores)",
+        "single": 1196,
+        "multi": 4421
+    },
+    {
+        "name": "Intel Core i5-9600T 2.3 GHz (6 cores)",
+        "single": 1309,
+        "multi": 4410
+    },
+    {
+        "name": "Intel Core i7-4790K 4.0 GHz (4 cores)",
+        "single": 1403,
+        "multi": 4406
+    },
+    {
+        "name": "Intel Core i3-8350K 4.0 GHz (4 cores)",
+        "single": 1521,
+        "multi": 4394
+    },
+    {
+        "name": "Intel Core i7-9700TE 1.8 GHz (8 cores)",
+        "single": 1016,
+        "multi": 4377
+    },
+    {
+        "name": "AMD Ryzen 3 5400U 2.6 GHz (4 cores)",
+        "single": 1464,
+        "multi": 4366
+    },
+    {
+        "name": "Intel Core i7-8559U 2.7 GHz (4 cores)",
+        "single": 1398,
+        "multi": 4346
+    },
+    {
+        "name": "Intel Core i3-10105 3.7 GHz (4 cores)",
+        "single": 1476,
+        "multi": 4304
+    },
+    {
+        "name": "AMD Ryzen 3 5425U 2.7 GHz (4 cores)",
+        "single": 1499,
+        "multi": 4287
+    },
+    {
+        "name": "Intel Core i5-8600T 2.3 GHz (6 cores)",
+        "single": 1267,
+        "multi": 4274
+    },
+    {
+        "name": "Intel Core i7-1185G7E 2.8 GHz (4 cores)",
+        "single": 1522,
+        "multi": 4256
+    },
+    {
+        "name": "Intel Core i5-7600K 3.8 GHz (4 cores)",
+        "single": 1522,
+        "multi": 4241
+    },
+    {
+        "name": "Intel Core i5-9500T 2.2 GHz (6 cores)",
+        "single": 1250,
+        "multi": 4239
+    },
+    {
+        "name": "Intel Core i3-10300T 3.0 GHz (4 cores)",
+        "single": 1333,
+        "multi": 4218
+    },
+    {
+        "name": "Intel Core i3-10100 3.6 GHz (4 cores)",
+        "single": 1433,
+        "multi": 4217
+    },
+    {
+        "name": "AMD Ryzen 5 5500H 3.3 GHz (4 cores)",
+        "single": 1528,
+        "multi": 4213
+    },
+    {
+        "name": "Intel Core i3-N305 1.8 GHz (8 cores)",
+        "single": 1143,
+        "multi": 4205
+    },
+    {
+        "name": "Intel Core i7-6700 3.4 GHz (4 cores)",
+        "single": 1320,
+        "multi": 4205
+    },
+    {
+        "name": "Intel Core i7-7820HK 2.9 GHz (4 cores)",
+        "single": 1287,
+        "multi": 4190
+    },
+    {
+        "name": "Intel Core i5-8500T 2.1 GHz (6 cores)",
+        "single": 1191,
+        "multi": 4147
+    },
+    {
+        "name": "Intel Core i5-9400H 2.5 GHz (4 cores)",
+        "single": 1376,
+        "multi": 4145
+    },
+    {
+        "name": "Intel Pentium Gold G7400 3.7 GHz (2 cores)",
+        "single": 1960,
+        "multi": 4131
+    },
+    {
+        "name": "Intel Core i7-5775R 3.3 GHz (4 cores)",
+        "single": 1241,
+        "multi": 4123
+    },
+    {
+        "name": "AMD Ryzen 3 7330U 2.3 GHz (4 cores)",
+        "single": 1492,
+        "multi": 4121
+    },
+    {
+        "name": "Intel Core i5-5675C 3.1 GHz (4 cores)",
+        "single": 1371,
+        "multi": 4118
+    },
+    {
+        "name": "Intel Core i7-8557U 1.7 GHz (4 cores)",
+        "single": 1369,
+        "multi": 4118
+    },
+    {
+        "name": "Intel Core i5-8259U 2.3 GHz (4 cores)",
+        "single": 1241,
+        "multi": 4115
+    },
+    {
+        "name": "Intel Core i5-1145G7E 1.5 GHz (4 cores)",
+        "single": 1566,
+        "multi": 4114
+    },
+    {
+        "name": "Intel Core i5-10200H 2.4 GHz (4 cores)",
+        "single": 1347,
+        "multi": 4096
+    },
+    {
+        "name": "Intel Core i3-9350KF 4.0 GHz (4 cores)",
+        "single": 1534,
+        "multi": 4084
+    },
+    {
+        "name": "Intel Core i7-4770K 3.5 GHz (4 cores)",
+        "single": 1281,
+        "multi": 4083
+    },
+    {
+        "name": "Intel Core i7-1185GRE 1.8 GHz (4 cores)",
+        "single": 1848,
+        "multi": 4060
+    },
+    {
+        "name": "Intel Core i5-10300H 2.5 GHz (4 cores)",
+        "single": 1380,
+        "multi": 4053
+    },
+    {
+        "name": "Intel Core i5-6600K 3.5 GHz (4 cores)",
+        "single": 1428,
+        "multi": 4041
+    },
+    {
+        "name": "Intel Core i3-9300 3.7 GHz (4 cores)",
+        "single": 1498,
+        "multi": 4025
+    },
+    {
+        "name": "Intel Core i7-6820HK 2.7 GHz (4 cores)",
+        "single": 1234,
+        "multi": 4013
+    },
+    {
+        "name": "Intel Core i7-8705G 3.1 GHz (4 cores)",
+        "single": 1286,
+        "multi": 4000
+    },
+    {
+        "name": "Intel Core i3-1125G4 2.0 GHz (4 cores)",
+        "single": 1417,
+        "multi": 3998
+    },
+    {
+        "name": "Intel Core i5-9400T 1.8 GHz (6 cores)",
+        "single": 1155,
+        "multi": 3993
+    },
+    {
+        "name": "Intel Core i5-10400H 2.6 GHz (4 cores)",
+        "single": 1391,
+        "multi": 3981
+    },
+    {
+        "name": "Intel Core i7-7700T 2.9 GHz (4 cores)",
+        "single": 1260,
+        "multi": 3981
+    },
+    {
+        "name": "Intel Core i7-6770HQ 2.6 GHz (4 cores)",
+        "single": 1171,
+        "multi": 3936
+    },
+    {
+        "name": "Intel Core i7-7920HQ 3.1 GHz (4 cores)",
+        "single": 1254,
+        "multi": 3936
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 4450U 2.5 GHz (4 cores)",
+        "single": 1293,
+        "multi": 3930
+    },
+    {
+        "name": "Intel Core i5-8400T 1.7 GHz (6 cores)",
+        "single": 1116,
+        "multi": 3919
+    },
+    {
+        "name": "Intel Core i7-4771 3.5 GHz (4 cores)",
+        "single": 1229,
+        "multi": 3894
+    },
+    {
+        "name": "Intel Core i7-4790 3.6 GHz (4 cores)",
+        "single": 1241,
+        "multi": 3890
+    },
+    {
+        "name": "Intel Core i5-8257U 1.4 GHz (4 cores)",
+        "single": 1214,
+        "multi": 3878
+    },
+    {
+        "name": "Intel Core i7-4980HQ 2.8 GHz (4 cores)",
+        "single": 1242,
+        "multi": 3859
+    },
+    {
+        "name": "Intel Core i7-4940MX 3.1 GHz (4 cores)",
+        "single": 1247,
+        "multi": 3849
+    },
+    {
+        "name": "Intel Core i5-7600 3.5 GHz (4 cores)",
+        "single": 1390,
+        "multi": 3826
+    },
+    {
+        "name": "Intel Core i3-8300 3.7 GHz (4 cores)",
+        "single": 1327,
+        "multi": 3824
+    },
+    {
+        "name": "AMD Ryzen 5 2500X 3.6 GHz (4 cores)",
+        "single": 1129,
+        "multi": 3816
+    },
+    {
+        "name": "Intel Core i7-4770 3.4 GHz (4 cores)",
+        "single": 1210,
+        "multi": 3813
+    },
+    {
+        "name": "Intel Core i7-6920HQ 2.9 GHz (4 cores)",
+        "single": 1185,
+        "multi": 3793
+    },
+    {
+        "name": "Intel Core i5-9300HF 2.4 GHz (4 cores)",
+        "single": 1301,
+        "multi": 3784
+    },
+    {
+        "name": "Intel Core i3-9100F 3.6 GHz (4 cores)",
+        "single": 1406,
+        "multi": 3781
+    },
+    {
+        "name": "Intel Core i7-4790S 3.2 GHz (4 cores)",
+        "single": 1203,
+        "multi": 3773
+    },
+    {
+        "name": "Intel Core i5-9300H 2.4 GHz (4 cores)",
+        "single": 1292,
+        "multi": 3743
+    },
+    {
+        "name": "Intel Core i5-8300H 2.3 GHz (4 cores)",
+        "single": 1268,
+        "multi": 3736
+    },
+    {
+        "name": "Intel Core i7-4770R 3.2 GHz (4 cores)",
+        "single": 1217,
+        "multi": 3732
+    },
+    {
+        "name": "Intel Core i5-8279U 2.4 GHz (4 cores)",
+        "single": 1205,
+        "multi": 3731
+    },
+    {
+        "name": "Intel Core i5-5675R 3.1 GHz (4 cores)",
+        "single": 1231,
+        "multi": 3720
+    },
+    {
+        "name": "Intel Core i5-4670K 3.4 GHz (4 cores)",
+        "single": 1301,
+        "multi": 3702
+    },
+    {
+        "name": "Intel Core i3-10105T 3.0 GHz (4 cores)",
+        "single": 1285,
+        "multi": 3698
+    },
+    {
+        "name": "Intel Core i3-10100T 3.0 GHz (4 cores)",
+        "single": 1263,
+        "multi": 3685
+    },
+    {
+        "name": "AMD Ryzen 5 1500X 3.5 GHz (4 cores)",
+        "single": 1109,
+        "multi": 3681
+    },
+    {
+        "name": "AMD Ryzen 5 7520U 2.8 GHz (4 cores)",
+        "single": 1169,
+        "multi": 3681
+    },
+    {
+        "name": "Intel Core i7-4870HQ 2.5 GHz (4 cores)",
+        "single": 1133,
+        "multi": 3676
+    },
+    {
+        "name": "AMD Ryzen 3 7320U 2.4 GHz (4 cores)",
+        "single": 1211,
+        "multi": 3672
+    },
+    {
+        "name": "Intel Core i7-4930MX 3.0 GHz (4 cores)",
+        "single": 1252,
+        "multi": 3650
+    },
+    {
+        "name": "Intel Core i5-4690K 3.5 GHz (4 cores)",
+        "single": 1304,
+        "multi": 3647
+    },
+    {
+        "name": "Intel Core i7-4770S 3.1 GHz (4 cores)",
+        "single": 1177,
+        "multi": 3646
+    },
+    {
+        "name": "Intel Core i3-9100 3.6 GHz (4 cores)",
+        "single": 1395,
+        "multi": 3644
+    },
+    {
+        "name": "Intel Core i5-8400H 2.5 GHz (4 cores)",
+        "single": 1283,
+        "multi": 3644
+    },
+    {
+        "name": "Intel Core i7-7700HQ 2.8 GHz (4 cores)",
+        "single": 1171,
+        "multi": 3630
+    },
+    {
+        "name": "Intel Core i7-4960HQ 2.6 GHz (4 cores)",
+        "single": 1095,
+        "multi": 3629
+    },
+    {
+        "name": "AMD Ryzen 5 3400G 3.7 GHz (4 cores)",
+        "single": 1137,
+        "multi": 3623
+    },
+    {
+        "name": "AMD Ryzen 3 5300U 2.6 GHz (4 cores)",
+        "single": 1209,
+        "multi": 3615
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 1500 3.5 GHz (4 cores)",
+        "single": 1144,
+        "multi": 3602
+    },
+    {
+        "name": "Intel Core i7-6700T 2.8 GHz (4 cores)",
+        "single": 1207,
+        "multi": 3585
+    },
+    {
+        "name": "Intel Core i7-7820HQ 2.9 GHz (4 cores)",
+        "single": 1187,
+        "multi": 3573
+    },
+    {
+        "name": "Intel Core i7-1060NG7 1.2 GHz (4 cores)",
+        "single": 1264,
+        "multi": 3571
+    },
+    {
+        "name": "Intel Core i3-9300T 3.2 GHz (4 cores)",
+        "single": 1317,
+        "multi": 3566
+    },
+    {
+        "name": "Intel Core i5-6600 3.3 GHz (4 cores)",
+        "single": 1297,
+        "multi": 3560
+    },
+    {
+        "name": "Intel Core i5-7500 3.4 GHz (4 cores)",
+        "single": 1283,
+        "multi": 3534
+    },
+    {
+        "name": "Intel Pentium Gold G7400T 3.1 GHz (2 cores)",
+        "single": 1657,
+        "multi": 3529
+    },
+    {
+        "name": "Intel Core i3-8100B 3.6 GHz (4 cores)",
+        "single": 1232,
+        "multi": 3517
+    },
+    {
+        "name": "Intel Core i7-6820EQ 2.8 GHz (4 cores)",
+        "single": 1172,
+        "multi": 3517
+    },
+    {
+        "name": "Intel Core i7-4770T 2.5 GHz (4 cores)",
+        "single": 1196,
+        "multi": 3492
+    },
+    {
+        "name": "Intel Core i7-4790T 2.7 GHz (4 cores)",
+        "single": 1190,
+        "multi": 3488
+    },
+    {
+        "name": "Intel Core i7-6820HQ 2.7 GHz (4 cores)",
+        "single": 1122,
+        "multi": 3479
+    },
+    {
+        "name": "Intel Core i3-8100 3.6 GHz (4 cores)",
+        "single": 1267,
+        "multi": 3472
+    },
+    {
+        "name": "Intel Core i3-10100E 3.2 GHz (4 cores)",
+        "single": 1151,
+        "multi": 3467
+    },
+    {
+        "name": "Intel Core i5-7600T 2.8 GHz (4 cores)",
+        "single": 1241,
+        "multi": 3433
+    },
+    {
+        "name": "Intel Core i7-6700HQ 2.6 GHz (4 cores)",
+        "single": 1099,
+        "multi": 3430
+    },
+    {
+        "name": "Intel Core i7-4860HQ 2.4 GHz (4 cores)",
+        "single": 1025,
+        "multi": 3426
+    },
+    {
+        "name": "Intel Core i3-8300T 3.2 GHz (4 cores)",
+        "single": 1173,
+        "multi": 3421
+    },
+    {
+        "name": "Intel Core i7-4910MQ 2.9 GHz (4 cores)",
+        "single": 1134,
+        "multi": 3411
+    },
+    {
+        "name": "Intel Core i5-8305G 2.8 GHz (4 cores)",
+        "single": 1108,
+        "multi": 3409
+    },
+    {
+        "name": "Intel Core i7-4900MQ 2.8 GHz (4 cores)",
+        "single": 1125,
+        "multi": 3408
+    },
+    {
+        "name": "Intel Core i7-4770HQ 2.2 GHz (4 cores)",
+        "single": 1011,
+        "multi": 3383
+    },
+    {
+        "name": "AMD Ryzen 3 4300U 2.7 GHz (4 cores)",
+        "single": 1258,
+        "multi": 3362
+    },
+    {
+        "name": "Intel Core i5-4690 3.5 GHz (4 cores)",
+        "single": 1212,
+        "multi": 3343
+    },
+    {
+        "name": "AMD Ryzen 3 2300X 3.5 GHz (4 cores)",
+        "single": 1212,
+        "multi": 3334
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 3400GE 3.3 GHz (4 cores)",
+        "single": 1099,
+        "multi": 3296
+    },
+    {
+        "name": "Intel Core i5-1030NG7 1.1 GHz (4 cores)",
+        "single": 1291,
+        "multi": 3287
+    },
+    {
+        "name": "Intel Core i5-6500 3.2 GHz (4 cores)",
+        "single": 1202,
+        "multi": 3287
+    },
+    {
+        "name": "Intel Core i5-7400 3.0 GHz (4 cores)",
+        "single": 1194,
+        "multi": 3285
+    },
+    {
+        "name": "Intel Core i5-4670 3.4 GHz (4 cores)",
+        "single": 1185,
+        "multi": 3278
+    },
+    {
+        "name": "Intel Core i7-4750HQ 2.0 GHz (4 cores)",
+        "single": 996,
+        "multi": 3253
+    },
+    {
+        "name": "Intel Core i5-5575R 2.8 GHz (4 cores)",
+        "single": 1072,
+        "multi": 3250
+    },
+    {
+        "name": "Intel Core i5-4670S 3.1 GHz (4 cores)",
+        "single": 1175,
+        "multi": 3239
+    },
+    {
+        "name": "Intel Core i7-5700HQ 2.7 GHz (4 cores)",
+        "single": 1101,
+        "multi": 3237
+    },
+    {
+        "name": "Intel Core i3-9100T 3.1 GHz (4 cores)",
+        "single": 1237,
+        "multi": 3236
+    },
+    {
+        "name": "AMD Ryzen 5 2400G 3.6 GHz (4 cores)",
+        "single": 1039,
+        "multi": 3235
+    },
+    {
+        "name": "Intel Core i5-4690S 3.2 GHz (4 cores)",
+        "single": 1162,
+        "multi": 3227
+    },
+    {
+        "name": "Intel Core i7-4810MQ 2.8 GHz (4 cores)",
+        "single": 1108,
+        "multi": 3219
+    },
+    {
+        "name": "Intel Core i3-9100TE 2.2 GHz (4 cores)",
+        "single": 1105,
+        "multi": 3214
+    },
+    {
+        "name": "Intel Core i7-4850HQ 2.3 GHz (4 cores)",
+        "single": 996,
+        "multi": 3192
+    },
+    {
+        "name": "Intel Core i7-4800MQ 2.7 GHz (4 cores)",
+        "single": 1068,
+        "multi": 3178
+    },
+    {
+        "name": "Intel Core i5-4590 3.3 GHz (4 cores)",
+        "single": 1144,
+        "multi": 3164
+    },
+    {
+        "name": "Intel Core i7-6700TE 2.4 GHz (4 cores)",
+        "single": 1028,
+        "multi": 3154
+    },
+    {
+        "name": "AMD Ryzen 5 1400 3.2 GHz (4 cores)",
+        "single": 963,
+        "multi": 3134
+    },
+    {
+        "name": "Intel Core i3-8100T 3.1 GHz (4 cores)",
+        "single": 1103,
+        "multi": 3125
+    },
+    {
+        "name": "AMD Ryzen 3 1300X 3.5 GHz (4 cores)",
+        "single": 1098,
+        "multi": 3112
+    },
+    {
+        "name": "Intel Core i7-4700MQ 2.4 GHz (4 cores)",
+        "single": 1019,
+        "multi": 3107
+    },
+    {
+        "name": "Intel Core i5-4570 3.2 GHz (4 cores)",
+        "single": 1112,
+        "multi": 3094
+    },
+    {
+        "name": "Intel Core i5-6600T 2.7 GHz (4 cores)",
+        "single": 1167,
+        "multi": 3093
+    },
+    {
+        "name": "Intel Core i7-4785T 2.2 GHz (4 cores)",
+        "single": 959,
+        "multi": 3090
+    },
+    {
+        "name": "Intel Core i7-4710HQ 2.5 GHz (4 cores)",
+        "single": 1010,
+        "multi": 3088
+    },
+    {
+        "name": "Intel Core i5-6402P 2.8 GHz (4 cores)",
+        "single": 1135,
+        "multi": 3075
+    },
+    {
+        "name": "Intel Core i3-1115G4 3.0 GHz (2 cores)",
+        "single": 1578,
+        "multi": 3072
+    },
+    {
+        "name": "Intel Core i7-4720HQ 2.6 GHz (4 cores)",
+        "single": 1035,
+        "multi": 3071
+    },
+    {
+        "name": "AMD Ryzen 3 3200G 3.6 GHz (4 cores)",
+        "single": 1076,
+        "multi": 3070
+    },
+    {
+        "name": "Intel Core i5-7500T 2.7 GHz (4 cores)",
+        "single": 1108,
+        "multi": 3070
+    },
+    {
+        "name": "Intel Core i7-4700HQ 2.4 GHz (4 cores)",
+        "single": 999,
+        "multi": 3070
+    },
+    {
+        "name": "AMD Ryzen 7 3750H 2.3 GHz (4 cores)",
+        "single": 988,
+        "multi": 3069
+    },
+    {
+        "name": "Intel Core i7-4722HQ 2.4 GHz (4 cores)",
+        "single": 998,
+        "multi": 3053
+    },
+    {
+        "name": "Intel Core i5-7440HQ 2.8 GHz (4 cores)",
+        "single": 1184,
+        "multi": 3046
+    },
+    {
+        "name": "Intel Core i5-6400 2.7 GHz (4 cores)",
+        "single": 1116,
+        "multi": 3045
+    },
+    {
+        "name": "Intel Core i5-7300HQ 2.5 GHz (4 cores)",
+        "single": 1121,
+        "multi": 3045
+    },
+    {
+        "name": "Intel Core i5-10210U 1.6 GHz (4 cores)",
+        "single": 1197,
+        "multi": 3035
+    },
+    {
+        "name": "Intel Core i7-4710MQ 2.5 GHz (4 cores)",
+        "single": 1016,
+        "multi": 3034
+    },
+    {
+        "name": "Intel Core i3-7350K 4.2 GHz (2 cores)",
+        "single": 1492,
+        "multi": 3014
+    },
+    {
+        "name": "Intel Core i3-1115G4E 2.2 GHz (2 cores)",
+        "single": 1688,
+        "multi": 3000
+    },
+    {
+        "name": "Intel Core i5-4590S 3.0 GHz (4 cores)",
+        "single": 1097,
+        "multi": 2992
+    },
+    {
+        "name": "Intel Core i7-4765T 2.0 GHz (4 cores)",
+        "single": 927,
+        "multi": 2980
+    },
+    {
+        "name": "Intel Core i7-4702HQ 2.2 GHz (4 cores)",
+        "single": 939,
+        "multi": 2960
+    },
+    {
+        "name": "Intel Core i5-4460 3.2 GHz (4 cores)",
+        "single": 1069,
+        "multi": 2958
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 3200GE 3.3 GHz (4 cores)",
+        "single": 1049,
+        "multi": 2952
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 3700U 2.3 GHz (4 cores)",
+        "single": 930,
+        "multi": 2952
+    },
+    {
+        "name": "Intel Core i7-4702MQ 2.2 GHz (4 cores)",
+        "single": 957,
+        "multi": 2951
+    },
+    {
+        "name": "Intel Core i5-4570S 2.9 GHz (4 cores)",
+        "single": 1082,
+        "multi": 2946
+    },
+    {
+        "name": "Intel Core i5-4440 3.1 GHz (4 cores)",
+        "single": 1042,
+        "multi": 2922
+    },
+    {
+        "name": "Intel Core i5-6440HQ 2.6 GHz (4 cores)",
+        "single": 1096,
+        "multi": 2916
+    },
+    {
+        "name": "Intel Core i7-4712MQ 2.3 GHz (4 cores)",
+        "single": 949,
+        "multi": 2894
+    },
+    {
+        "name": "Intel Core i5-4570R 2.7 GHz (4 cores)",
+        "single": 952,
+        "multi": 2890
+    },
+    {
+        "name": "AMD Ryzen 5 3550H 2.1 GHz (4 cores)",
+        "single": 945,
+        "multi": 2860
+    },
+    {
+        "name": "AMD Ryzen 3 1200 3.1 GHz (4 cores)",
+        "single": 996,
+        "multi": 2850
+    },
+    {
+        "name": "Intel Core i5-7400T 2.4 GHz (4 cores)",
+        "single": 1029,
+        "multi": 2847
+    },
+    {
+        "name": "AMD Ryzen 3 2200G 3.5 GHz (4 cores)",
+        "single": 1000,
+        "multi": 2844
+    },
+    {
+        "name": "Intel Core i5-4430 3.0 GHz (4 cores)",
+        "single": 1014,
+        "multi": 2838
+    },
+    {
+        "name": "Intel Core i5-6500T 2.5 GHz (4 cores)",
+        "single": 1043,
+        "multi": 2827
+    },
+    {
+        "name": "Intel Celeron G6900 3.4 GHz (2 cores)",
+        "single": 1673,
+        "multi": 2803
+    },
+    {
+        "name": "Intel Core i5-6500TE 2.3 GHz (4 cores)",
+        "single": 1078,
+        "multi": 2800
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 1300 3.5 GHz (4 cores)",
+        "single": 1038,
+        "multi": 2776
+    },
+    {
+        "name": "Intel Core i5-4430S 2.7 GHz (4 cores)",
+        "single": 979,
+        "multi": 2772
+    },
+    {
+        "name": "Intel Core i4-4690T 2.5 GHz (4 cores)",
+        "single": 1030,
+        "multi": 2769
+    },
+    {
+        "name": "Intel Core i5-6300HQ 2.3 GHz (4 cores)",
+        "single": 1023,
+        "multi": 2768
+    },
+    {
+        "name": "AMD Ryzen 3 2300U 2.0 GHz (4 cores)",
+        "single": 952,
+        "multi": 2766
+    },
+    {
+        "name": "Intel Core i5-4460S 2.9 GHz (4 cores)",
+        "single": 1027,
+        "multi": 2754
+    },
+    {
+        "name": "Intel Core i7-4712HQ 2.3 GHz (4 cores)",
+        "single": 919,
+        "multi": 2742
+    },
+    {
+        "name": "Intel Celeron G6900E 3.0 GHz (2 cores)",
+        "single": 1561,
+        "multi": 2702
+    },
+    {
+        "name": "Intel Core i7-10510U 1.8 GHz (4 cores)",
+        "single": 1079,
+        "multi": 2696
+    },
+    {
+        "name": "AMD Ryzen 3 5125C 3.0 GHz (2 cores)",
+        "single": 1266,
+        "multi": 2674
+    },
+    {
+        "name": "AMD Ryzen 7 3700U 2.3 GHz (4 cores)",
+        "single": 916,
+        "multi": 2670
+    },
+    {
+        "name": "Intel Core i3-6320 3.9 GHz (2 cores)",
+        "single": 1314,
+        "multi": 2659
+    },
+    {
+        "name": "Intel Core i7-7567U 3.5 GHz (2 cores)",
+        "single": 1301,
+        "multi": 2619
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 3500U 2.1 GHz (4 cores)",
+        "single": 902,
+        "multi": 2610
+    },
+    {
+        "name": "Intel Core i3-7300 4.0 GHz (2 cores)",
+        "single": 1340,
+        "multi": 2610
+    },
+    {
+        "name": "AMD Ryzen 5 3580U Microsoft Surface Edition 2.1 GHz (4 cores)",
+        "single": 892,
+        "multi": 2590
+    },
+    {
+        "name": "Intel Core i3-7320 4.1 GHz (2 cores)",
+        "single": 1330,
+        "multi": 2586
+    },
+    {
+        "name": "Intel Pentium Gold 7505 2.0 GHz (2 cores)",
+        "single": 1327,
+        "multi": 2557
+    },
+    {
+        "name": "Intel Core i5-4590T 2.0 GHz (4 cores)",
+        "single": 918,
+        "multi": 2556
+    },
+    {
+        "name": "AMD Ryzen 7 3780U Microsoft Surface Edition 2.3 GHz (4 cores)",
+        "single": 849,
+        "multi": 2554
+    },
+    {
+        "name": "Intel Core i5-4670T 2.3 GHz (4 cores)",
+        "single": 972,
+        "multi": 2554
+    },
+    {
+        "name": "Intel Core i5-6400T 2.2 GHz (4 cores)",
+        "single": 937,
+        "multi": 2550
+    },
+    {
+        "name": "Intel Core i3-6300 3.8 GHz (2 cores)",
+        "single": 1271,
+        "multi": 2542
+    },
+    {
+        "name": "AMD Ryzen 7 PRO 2700U 2.2 GHz (4 cores)",
+        "single": 847,
+        "multi": 2513
+    },
+    {
+        "name": "AMD Ryzen 5 3500U 2.1 GHz (4 cores)",
+        "single": 876,
+        "multi": 2508
+    },
+    {
+        "name": "AMD Ryzen 5 PRO 2500U 2.0 GHz (4 cores)",
+        "single": 863,
+        "multi": 2505
+    },
+    {
+        "name": "Intel Core i3-7101TE 3.4 GHz (2 cores)",
+        "single": 1217,
+        "multi": 2503
+    },
+    {
+        "name": "Intel Core i3-7100 3.9 GHz (2 cores)",
+        "single": 1265,
+        "multi": 2485
+    },
+    {
+        "name": "Intel Core i3-8109U 3.0 GHz (2 cores)",
+        "single": 1188,
+        "multi": 2455
+    },
+    {
+        "name": "Intel Celeron G6900T 2.8 GHz (2 cores)",
+        "single": 1424,
+        "multi": 2450
+    },
+    {
+        "name": "Intel Core i5-7267U 3.1 GHz (2 cores)",
+        "single": 1121,
+        "multi": 2401
+    },
+    {
+        "name": "AMD Ryzen 5 2500U 2.0 GHz (4 cores)",
+        "single": 818,
+        "multi": 2395
+    },
+    {
+        "name": "Intel Core i3-1005G1 1.2 GHz (2 cores)",
+        "single": 1289,
+        "multi": 2394
+    },
+    {
+        "name": "Intel Core i3-4370 3.8 GHz (2 cores)",
+        "single": 1205,
+        "multi": 2388
+    },
+    {
+        "name": "Intel Core i7-6567U 3.3 GHz (2 cores)",
+        "single": 1118,
+        "multi": 2382
+    },
+    {
+        "name": "Intel Core i3-8121U 2.2 GHz (2 cores)",
+        "single": 1178,
+        "multi": 2370
+    },
+    {
+        "name": "Intel Core i3-6100 3.7 GHz (2 cores)",
+        "single": 1201,
+        "multi": 2359
+    },
+    {
+        "name": "Intel Core i5-7260U 2.2 GHz (2 cores)",
+        "single": 1115,
+        "multi": 2355
+    },
+    {
+        "name": "Intel Core i3-6300T 3.3 GHz (2 cores)",
+        "single": 1118,
+        "multi": 2339
+    },
+    {
+        "name": "Intel Core i3-4360 3.7 GHz (2 cores)",
+        "single": 1182,
+        "multi": 2326
+    },
+    {
+        "name": "Intel Core i5-7360U 2.3 GHz (2 cores)",
+        "single": 1125,
+        "multi": 2306
+    },
+    {
+        "name": "Intel Core i7-7660U 2.5 GHz (2 cores)",
+        "single": 1150,
+        "multi": 2280
+    },
+    {
+        "name": "Intel Core i3-1000NG4 1.1 GHz (2 cores)",
+        "single": 1254,
+        "multi": 2262
+    },
+    {
+        "name": "Intel Core i3-7100T 3.4 GHz (2 cores)",
+        "single": 1109,
+        "multi": 2221
+    },
+    {
+        "name": "Intel Pentium 6805 1.1 GHz (2 cores)",
+        "single": 1209,
+        "multi": 2212
+    },
+    {
+        "name": "Intel Core i5-6267U 2.9 GHz (2 cores)",
+        "single": 1057,
+        "multi": 2205
+    },
+    {
+        "name": "Intel Pentium II/III 0 MHz (1 core)",
+        "single": 2231,
+        "multi": 2187
+    },
+    {
+        "name": "Intel Core i7-6660U 2.4 GHz (2 cores)",
+        "single": 1078,
+        "multi": 2179
+    },
+    {
+        "name": "Intel Core i5-4460T 1.9 GHz (4 cores)",
+        "single": 807,
+        "multi": 2174
+    },
+    {
+        "name": "AMD Athlon Gold 7220U 2.4 GHz (2 cores)",
+        "single": 1040,
+        "multi": 2171
+    },
+    {
+        "name": "Intel Core i3-4170 3.7 GHz (2 cores)",
+        "single": 1120,
+        "multi": 2167
+    },
+    {
+        "name": "Intel Core i3-6098P 3.6 GHz (2 cores)",
+        "single": 1094,
+        "multi": 2156
+    },
+    {
+        "name": "Intel Core i3-10110U 2.1 GHz (2 cores)",
+        "single": 1206,
+        "multi": 2154
+    },
+    {
+        "name": "Intel Core i3-4350 3.6 GHz (2 cores)",
+        "single": 961,
+        "multi": 2143
+    },
+    {
+        "name": "AMD Ryzen 3 PRO 1200 3.1 GHz (4 cores)",
+        "single": 876,
+        "multi": 2139
+    },
+    {
+        "name": "Intel Core i3-4340 3.6 GHz (2 cores)",
+        "single": 1024,
+        "multi": 2126
+    },
+    {
+        "name": "Intel Core i7-6560U 2.2 GHz (2 cores)",
+        "single": 1011,
+        "multi": 2113
+    },
+    {
+        "name": "Intel Core i3-6100T 3.2 GHz (2 cores)",
+        "single": 1055,
+        "multi": 2089
+    },
+    {
+        "name": "Intel Core i3-4330 3.5 GHz (2 cores)",
+        "single": 1063,
+        "multi": 2085
+    },
+    {
+        "name": "Intel Core i7-5557U 3.1 GHz (2 cores)",
+        "single": 1059,
+        "multi": 2083
+    },
+    {
+        "name": "Intel Core i3-4160 3.6 GHz (2 cores)",
+        "single": 1075,
+        "multi": 2081
+    },
+    {
+        "name": "Intel Core i7-7560U 2.4 GHz (2 cores)",
+        "single": 1108,
+        "multi": 2080
+    },
+    {
+        "name": "Intel Core i3-4150 3.5 GHz (2 cores)",
+        "single": 1054,
+        "multi": 2052
+    },
+    {
+        "name": "Intel Core i7-6650U 2.2 GHz (2 cores)",
+        "single": 1005,
+        "multi": 2044
+    },
+    {
+        "name": "Intel Core i5-4570T 2.9 GHz (2 cores)",
+        "single": 1039,
+        "multi": 2009
+    },
+    {
+        "name": "Intel Core i5-5287U 2.9 GHz (2 cores)",
+        "single": 1030,
+        "multi": 2009
+    },
+    {
+        "name": "Intel Core i3-4130 3.4 GHz (2 cores)",
+        "single": 1017,
+        "multi": 1997
+    },
+    {
+        "name": "AMD Athlon 3000G 3.5 GHz (2 cores)",
+        "single": 957,
+        "multi": 1971
+    },
+    {
+        "name": "Intel Core i7-4558U 2.8 GHz (2 cores)",
+        "single": 1007,
+        "multi": 1966
+    },
+    {
+        "name": "Intel Core i3-4170T 3.2 GHz (2 cores)",
+        "single": 975,
+        "multi": 1950
+    },
+    {
+        "name": "Intel Core i7-4578U 3.0 GHz (2 cores)",
+        "single": 1002,
+        "multi": 1950
+    },
+    {
+        "name": "Intel Core i5-6260U 1.8 GHz (2 cores)",
+        "single": 928,
+        "multi": 1937
+    },
+    {
+        "name": "Intel Core i5-4200H 2.8 GHz (2 cores)",
+        "single": 1002,
+        "multi": 1926
+    },
+    {
+        "name": "Intel Core i7-4600M 2.9 GHz (2 cores)",
+        "single": 1007,
+        "multi": 1918
+    },
+    {
+        "name": "Intel Core i5-4210H 2.9 GHz (2 cores)",
+        "single": 1007,
+        "multi": 1916
+    },
+    {
+        "name": "Intel Core i7-4610M 3.0 GHz (2 cores)",
+        "single": 1026,
+        "multi": 1909
+    },
+    {
+        "name": "Intel Core i3-8130U 2.2 GHz (2 cores)",
+        "single": 1019,
+        "multi": 1904
+    },
+    {
+        "name": "AMD Athlon 200GE 3.2 GHz (2 cores)",
+        "single": 915,
+        "multi": 1894
+    },
+    {
+        "name": "AMD Athlon PRO 200GE 3.2 GHz (2 cores)",
+        "single": 932,
+        "multi": 1887
+    },
+    {
+        "name": "AMD Athlon PRO 300GE 3.4 GHz (2 cores)",
+        "single": 930,
+        "multi": 1887
+    },
+    {
+        "name": "Intel Core i3-6100TE 2.7 GHz (2 cores)",
+        "single": 938,
+        "multi": 1886
+    },
+    {
+        "name": "Intel Core i5-4310M 2.7 GHz (2 cores)",
+        "single": 999,
+        "multi": 1884
+    },
+    {
+        "name": "Intel Core i5-4308U 2.8 GHz (2 cores)",
+        "single": 956,
+        "multi": 1872
+    },
+    {
+        "name": "Intel Core i7-5650U 2.2 GHz (2 cores)",
+        "single": 966,
+        "multi": 1871
+    },
+    {
+        "name": "Intel Core i5-4570TE 2.7 GHz (2 cores)",
+        "single": 966,
+        "multi": 1857
+    },
+    {
+        "name": "Intel Core i3-4160T 3.1 GHz (2 cores)",
+        "single": 922,
+        "multi": 1846
+    },
+    {
+        "name": "Intel Core i5-4300M 2.6 GHz (2 cores)",
+        "single": 949,
+        "multi": 1842
+    },
+    {
+        "name": "Intel Core i5-4340M 2.9 GHz (2 cores)",
+        "single": 926,
+        "multi": 1801
+    },
+    {
+        "name": "Intel Core i5-5257U 2.7 GHz (2 cores)",
+        "single": 929,
+        "multi": 1798
+    },
+    {
+        "name": "Intel Core i3-4130T 2.9 GHz (2 cores)",
+        "single": 900,
+        "multi": 1785
+    },
+    {
+        "name": "Intel Core i5-4278U 2.6 GHz (2 cores)",
+        "single": 909,
+        "multi": 1782
+    },
+    {
+        "name": "Intel Core i3-7130U 2.7 GHz (2 cores)",
+        "single": 876,
+        "multi": 1776
+    },
+    {
+        "name": "Intel Core i7-5600U 2.6 GHz (2 cores)",
+        "single": 927,
+        "multi": 1768
+    },
+    {
+        "name": "Intel Core i3-4150T 3.0 GHz (2 cores)",
+        "single": 890,
+        "multi": 1767
+    },
+    {
+        "name": "Intel Core i5-4210M 2.6 GHz (2 cores)",
+        "single": 906,
+        "multi": 1762
+    },
+    {
+        "name": "Intel Core i5-6360U 2.0 GHz (2 cores)",
+        "single": 842,
+        "multi": 1736
+    },
+    {
+        "name": "Intel Core i5-4200M 2.5 GHz (2 cores)",
+        "single": 877,
+        "multi": 1715
+    },
+    {
+        "name": "Intel Pentium Gold G6405 4.1 GHz (2 cores)",
+        "single": 841,
+        "multi": 1712
+    },
+    {
+        "name": "Intel Core i7-5500U 2.4 GHz (2 cores)",
+        "single": 883,
+        "multi": 1696
+    },
+    {
+        "name": "Intel Core i5-4288U 2.6 GHz (2 cores)",
+        "single": 876,
+        "multi": 1691
+    },
+    {
+        "name": "Intel Core i5-8210Y 1.6 GHz (2 cores)",
+        "single": 961,
+        "multi": 1683
+    },
+    {
+        "name": "Intel Core i5-5350U 1.8 GHz (2 cores)",
+        "single": 868,
+        "multi": 1675
+    },
+    {
+        "name": "AMD Athlon Gold 3150U 2.4 GHz (2 cores)",
+        "single": 816,
+        "multi": 1672
+    },
+    {
+        "name": "AMD Athlon Gold 3150C 2.4 GHz (2 cores)",
+        "single": 863,
+        "multi": 1665
+    },
+    {
+        "name": "Intel Core i3-6157U 2.4 GHz (2 cores)",
+        "single": 812,
+        "multi": 1663
+    },
+    {
+        "name": "Intel Core i3-6100H 2.7 GHz (2 cores)",
+        "single": 824,
+        "multi": 1657
+    },
+    {
+        "name": "Intel Core i5-4258U 2.4 GHz (2 cores)",
+        "single": 834,
+        "multi": 1654
+    },
+    {
+        "name": "Intel Pentium Gold G6400 4.0 GHz (2 cores)",
+        "single": 802,
+        "multi": 1651
+    },
+    {
+        "name": "Intel Core i7-4510U 2.0 GHz (2 cores)",
+        "single": 879,
+        "multi": 1649
+    },
+    {
+        "name": "Intel Core i7-4600U 2.1 GHz (2 cores)",
+        "single": 881,
+        "multi": 1628
+    },
+    {
+        "name": "Intel Core i5-5250U 1.6 GHz (2 cores)",
+        "single": 828,
+        "multi": 1594
+    },
+    {
+        "name": "Intel Core i5-4310U 2.0 GHz (2 cores)",
+        "single": 808,
+        "multi": 1569
+    },
+    {
+        "name": "Intel Core i5-5300U 2.3 GHz (2 cores)",
+        "single": 823,
+        "multi": 1568
+    },
+    {
+        "name": "AMD Athlon Silver 7120U 2.4 GHz (2 cores)",
+        "single": 944,
+        "multi": 1567
+    },
+    {
+        "name": "Intel Core i7-4500U 1.8 GHz (2 cores)",
+        "single": 824,
+        "multi": 1566
+    },
+    {
+        "name": "Intel Core i7-4650U 1.7 GHz (2 cores)",
+        "single": 854,
+        "multi": 1518
+    }
+]
